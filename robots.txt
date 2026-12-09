@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /download/
+Disallow: /free/
+
+Sitemap: https://livingwellmeg.com/sitemap.xml

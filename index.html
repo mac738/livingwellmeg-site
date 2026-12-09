@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LivingWellMeg: Food, Fitness, Home, Fashion &amp; Wellbeing</title>
+<meta name="description" content="Real life, unfiltered growth. Upgrade your food, fitness, home, style and mindset, one small step at a time.">
+<meta name="p:domain_verify" content="4c08ce29c5a532c215ec057a9b585a9e">
+<meta name="google-site-verification" content="H7FeUHLjxX2zDiZTdLQ5ouFMnacDZEgWToi8EX5fhoM">
+<link rel="canonical" href="https://livingwellmeg.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LivingWellMeg">
+<meta property="og:title" content="LivingWellMeg: Food, Fitness, Home, Fashion &amp; Wellbeing">
+<meta property="og:description" content="Real life, unfiltered growth. Upgrade your food, fitness, home, style and mindset, one small step at a time.">
+<meta property="og:image" content="https://livingwellmeg.com/img/cozy-chair.jpg">
+<meta property="og:url" content="https://livingwellmeg.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/app/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --surface:#ffffff; --ink:#111111; --muted:#666666; --line:#e5e5e5;
+  --accent:#111111; --accent-ink:#ffffff; --accent-soft:#f2f2f2; --warm:#111111; --warm-soft:#ebebeb;
+  --radius:16px; --max:1120px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b0b0b; --surface:#151515; --ink:#f5f5f5; --muted:#a3a3a3; --line:#2a2a2a;
+    --accent:#f5f5f5; --accent-ink:#0b0b0b; --accent-soft:#1f1f1f; --warm:#f5f5f5; --warm-soft:#262626;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Space Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)} h2{font-size:clamp(1.7rem,3.4vw,2.4rem)} h3{font-size:1.3rem}
+p{margin:0 0 1em} a{color:var(--accent)}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.muted{color:var(--muted)}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);font-weight:600;margin-bottom:.8em}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-family:'Space Grotesk',serif;font-size:1.35rem;font-weight:600;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo span{width:30px;height:30px;border-radius:50%;background:var(--accent);display:inline-grid;place-items:center;color:var(--accent-ink);font-size:.95rem}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.links a.active,.links a:hover{color:var(--accent)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--ink);font:inherit}
+@media (max-width:760px){
+  .menu-btn{display:block}
+  .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  .links.open{display:flex}
+  .links a{padding:12px 0;width:100%;border-bottom:1px solid var(--line)}
+  .links .btn{margin-top:12px;text-align:center}
+}
+
+/* buttons */
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink)!important;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:600 .95rem 'Space Grotesk',sans-serif;transition:transform .15s,opacity .15s}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)!important;border:1.5px solid var(--line)}
+.btn.warm{background:var(--warm);color:#fff!important}
+
+/* sections */
+section{padding:80px 0}
+.hero{padding:90px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:520px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding:56px 0 40px}}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:860px){.grid-2,.grid-3{grid-template-columns:1fr}}
+
+/* product art (pure CSS, swap for your photos) */
+.art{aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.art.journal{background:var(--warm-soft)}
+.art.app{background:var(--accent-soft)}
+.book{width:44%;aspect-ratio:3/4;background:var(--accent);border-radius:6px 14px 14px 6px;box-shadow:12px 14px 0 -2px color-mix(in srgb,var(--ink) 12%,transparent);display:grid;place-items:center;color:var(--accent-ink);font-family:'Space Grotesk',serif;text-align:center;padding:12px;font-size:clamp(.9rem,2vw,1.15rem);position:relative}
+.book::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--accent-ink) 35%,transparent)}
+.phone{width:34%;aspect-ratio:9/18;background:var(--ink);border-radius:22px;padding:7px;box-shadow:12px 14px 0 -2px color-mix(in srgb,var(--ink) 12%,transparent)}
+.screen{background:var(--bg);border-radius:16px;height:100%;overflow:hidden;padding:12px 9px;display:flex;flex-direction:column;gap:6px;font-size:.55rem;color:var(--ink)}
+.screen b{font-family:'Space Grotesk',serif;font-size:.75rem}
+.chip{background:var(--accent-soft);border-radius:6px;padding:5px 6px}
+.chip.w{background:var(--warm-soft)}
+.badge{position:absolute;z-index:2;top:16px;left:16px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:600}
+
+.product-body{padding:26px}
+.price{font-family:'Space Grotesk',serif;font-size:1.6rem;margin:6px 0 14px}
+.price small{font-family:'Space Grotesk';font-size:.85rem;color:var(--muted);font-weight:400}
+ul.checks{list-style:none;padding:0;margin:0 0 22px}
+ul.checks li{padding-left:26px;position:relative;margin-bottom:8px}
+ul.checks li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+
+/* blog */
+.post-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s}
+.post-card:hover{transform:translateY(-3px)}
+.post-thumb{aspect-ratio:16/9;display:grid;place-items:center;font-size:2.4rem}
+.post-card .body{padding:22px}
+.meta{font-size:.82rem;color:var(--muted);margin-bottom:8px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.tag{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font:500 .88rem 'Space Grotesk';color:var(--ink);cursor:pointer}
+.tag.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+article.post{max-width:700px;margin:0 auto}
+article.post .content{font-size:1.08rem}
+article.post .content h2{font-size:1.6rem;margin-top:1.6em}
+article.post blockquote{margin:1.5em 0;padding:4px 0 4px 20px;border-left:3px solid var(--warm);font-family:'Space Grotesk',serif;font-size:1.25rem;color:var(--muted)}
+
+/* topics */
+.topic-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.topic{border-radius:18px;padding:22px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:120px;justify-content:flex-end;transition:transform .15s}
+.topic:hover{transform:translateY(-3px)}
+.topic span{font-size:1.8rem}.topic b{font-family:'Space Grotesk',serif;font-size:1.1rem}
+.topic.wide{grid-column:span 2}
+.grid-5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.explore{padding:22px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:transform .15s}
+.explore:hover{transform:translateY(-3px)}
+.explore p{font-size:.92rem;flex:1}
+.explore span{color:var(--accent);font-weight:600;font-size:.9rem}
+.ex-ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+@media (max-width:1000px){.grid-5{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid-5{grid-template-columns:1fr}.topic{min-height:96px;padding:16px}}
+/* shop */
+.shop-card{display:flex;flex-direction:column}
+.shop-card .product-body{display:flex;flex-direction:column;flex:1;padding:22px}
+.shop-card .product-body p{flex:1}
+.shop-img{display:block;text-decoration:none}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row2 .btn{text-align:center;padding:11px 14px}
+.coming{padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;border-style:dashed;background:transparent}
+.quote-card{padding:28px;background:var(--warm-soft);border:0}
+.quote-card .qmark{font-family:'Space Grotesk',serif;font-size:3rem;line-height:.6;color:var(--warm);margin-bottom:8px}
+.quote-card .quote{font-size:1.2rem;line-height:1.5}
+.hero-photo{border-radius:24px;overflow:hidden;aspect-ratio:8/7;background:var(--warm-soft)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.about-top{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center;margin-bottom:12px}
+.about-top img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+@media (max-width:640px){.about-top{grid-template-columns:1fr}.about-top img{max-width:320px}}
+.ig-row{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center}
+.ig-photo{display:block;border-radius:24px;overflow:hidden;aspect-ratio:1}
+.ig-photo img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.ig-row{grid-template-columns:1fr;gap:28px}.ig-photo{max-width:320px}}
+.closet-art{background:linear-gradient(135deg,var(--accent-soft),var(--warm-soft));flex-direction:column;display:flex;align-items:center;justify-content:center;gap:10px}
+.closet-ico{font-size:3.4rem;filter:grayscale(1)}
+.ex-ico,.topic span,.step>div:first-child{filter:grayscale(1)}
+.closet-lbl{font-family:'Space Grotesk',serif;font-size:1.5rem;color:var(--ink)}
+.install-steps{padding-left:20px;margin:10px 0 0}.install-steps li{margin-bottom:8px}
+.post-thumb{overflow:hidden}
+.post-thumb img{filter:none}
+.post-thumb:has(img){filter:none}
+.post-fig{margin:1.6em 0}
+.post-fig img{width:100%;max-width:520px;display:block;margin:0 auto}
+.post-fig figcaption{text-align:center;color:var(--muted);font-size:.88rem;margin-top:8px}
+.post-video{margin:1.4em auto 2em;max-width:380px}
+.post-video video{width:100%;aspect-ratio:9/16;background:#111;display:block}
+.post-video figcaption{text-align:center;color:var(--muted);font-size:.88rem;margin-top:8px}
+.pin-btn{display:inline-flex;align-items:center;background:#e60023;color:#fff!important;text-decoration:none;font-weight:600;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;padding:10px 16px;margin:4px 0 20px}
+.pin-btn:hover{opacity:.9}
+.nl-free{grid-template-columns:200px 1fr!important;align-items:center}
+.nl-cover{width:100%;box-shadow:12px 14px 0 -2px rgba(255,255,255,.15)}
+.free-form form{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.free-form input{flex:1;min-width:200px;padding:13px 18px;border:1.5px solid var(--ink);font:inherit;background:var(--bg);color:var(--ink)}
+@media (max-width:760px){.nl-free{grid-template-columns:1fr!important}.nl-cover{max-width:180px}}
+.sub-done{padding:4px 0}
+.sub-done.dark .btn{background:#fff;color:#111!important}
+/* misc */
+.band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote{font-family:'Space Grotesk',serif;font-size:1.15rem}
+.newsletter{background:var(--accent);color:var(--accent-ink);border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.newsletter form{display:flex;gap:10px;flex-wrap:wrap}
+.newsletter input{flex:1;min-width:200px;padding:13px 18px;border-radius:999px;border:0;font:inherit;background:var(--bg);color:var(--ink)}
+.newsletter .btn{background:var(--warm);color:#fff!important}
+@media (max-width:760px){.newsletter{grid-template-columns:1fr;padding:32px 24px}}
+.steps{counter-reset:s}
+.step{padding:24px}
+.steps .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--warm-soft);color:var(--warm);font-weight:700;margin-bottom:14px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:10px 0 0;color:var(--muted)}
+footer{padding:48px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.foot a{color:var(--muted);margin-right:18px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-size:.92rem;opacity:0;transition:opacity .25s;pointer-events:none;max-width:calc(100% - 32px)}
+.toast.show{opacity:1}
+.back{display:inline-block;margin-bottom:28px;text-decoration:none;font-weight:500}
+
+/* ---- modern black & white ---- */
+body{letter-spacing:-.005em}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em}
+h1{font-size:clamp(2.4rem,5.6vw,4.2rem);line-height:1.02}
+.btn{border-radius:0;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;padding:14px 24px}
+.btn.ghost{border:1.5px solid var(--ink)}
+.card,.newsletter,.hero-photo,.ig-photo,.topic,.quote-card,.about-top img,.art,.tag,.ex-ico,.post-card,.shop-card,.chip,.toast{border-radius:0!important}
+.band{background:#f5f5f5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .band{background:#121212}}
+.eyebrow{color:var(--muted);letter-spacing:.2em}
+.logo span{border-radius:0}
+.newsletter{background:#111;color:#fff}
+.newsletter input{background:#fff;color:#111;border-radius:0}
+.newsletter .btn{background:#fff;color:#111!important}
+.hero-photo img,.about-top img,.ig-photo img{filter:grayscale(100%) contrast(1.05)}
+.quote-card{background:#111!important;color:#fff}
+.quote-card .quote{color:#fff}.quote-card .muted{color:#bbb}.quote-card .qmark{color:#fff}
+.card{border-color:var(--line)}
+.post-thumb{filter:grayscale(1)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo"><span>✦</span><b id="brandName">LivingWellMeg</b></a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+    <nav class="links">
+      <a href="/" data-r="home" class="active">Home</a>
+      <a href="/blog" data-r="blog">Blog</a>
+      <a href="/start-here" data-r="start-here">Start Here</a>
+      <a href="/about" data-r="about">About</a>
+      <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" aria-label="Instagram" style="display:inline-flex;align-items:center;gap:6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg><span class="ig-txt">Instagram</span></a>
+      <a href="/shop" class="btn" data-r="shop">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app">
+    <section class="hero"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Food · Fitness · Home · Fashion · Wellbeing</div>
+        <h1>Upgrade your everyday.</h1>
+        <p class="lead">Real life, unfiltered growth. Proof that investing in yourself changes everything. Simple, honest ways to level up how you eat, move, live, dress and think.</p>
+        <div class="cta-row"><a href="/blog" class="btn">Read the blog</a><a href="/shop" class="btn ghost">Shop</a></div>
+      </div>
+      <div class="hero-photo"><img src="/img/cozy-chair.jpg" alt="Relaxing in a cozy white chair at home" loading="eager"></div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="eyebrow">Explore</div><h2>Five ways to level up</h2>
+      <p class="muted" style="max-width:560px;margin-bottom:32px">Pick the area that needs a little love right now. Small upgrades add up.</p>
+      <div class="grid-5"><a href="/blog?tag=Food" class="card explore"><div class="ex-ico" style="background:var(--accent-soft)">🥗</div><h3>Food</h3><p class="muted">Simple upgrades to how you eat, without dieting.</p><span>Read posts →</span></a><a href="/blog?tag=Fitness" class="card explore"><div class="ex-ico" style="background:var(--warm-soft)">💪</div><h3>Fitness</h3><p class="muted">Movement that fits real life and real energy levels.</p><span>Read posts →</span></a><a href="/blog?tag=Home%20%26%20Organization" class="card explore"><div class="ex-ico" style="background:var(--accent-soft)">🏡</div><h3>Home &amp; Organization</h3><p class="muted">A calmer space, one small reset at a time.</p><span>Read posts →</span></a><a href="/blog?tag=Fashion" class="card explore"><div class="ex-ico" style="background:var(--warm-soft)">👗</div><h3>Fashion</h3><p class="muted">Getting dressed as an act of confidence.</p><span>Read posts →</span></a><a href="/blog?tag=Mindset%20%26%20Wellbeing" class="card explore"><div class="ex-ico" style="background:var(--accent-soft)">🌿</div><h3>Mindset &amp; Wellbeing</h3><p class="muted">Boundaries, healing and choosing yourself.</p><span>Read posts →</span></a></div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:32px">
+        <div><div class="eyebrow">From the blog</div><h2 style="margin:0">Latest posts</h2></div>
+        <a href="/blog">All posts →</a></div>
+      <div class="grid-3"><a class="card post-card" href="/blog/morning-devotions-time-with-god/">
+    <div class="post-thumb" style="background:var(--accent-soft)"><img src="/img/pins/pin-morning-devotions.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="body"><div class="meta">Mindset &amp; Wellbeing · 5 min read</div><h3>My Morning Devotions: Coffee, My Bible and Time with God</h3><p class="muted" style="margin:0">How I start my mornings: coffee, my Bible, prayer and a few quiet minutes with God before the day gets loud. A simple devotion routine you can try.</p></div></a><a class="card post-card" href="/blog/30-minute-gym-glute-workout/">
+    <div class="post-thumb" style="background:var(--warm-soft)"><img src="/img/pins/pin-glute-workout.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="body"><div class="meta">Fitness · 6 min read</div><h3>My 30-Minute Gym Workout for Building Your Booty</h3><p class="muted" style="margin:0">My exact gym glute workout: low bar back squats, goblet squats, curtsy lunges, a stair stepper warm-up and a stretch, with the weights I use.</p></div></a><a class="card post-card" href="/blog/winter-2026-fashion-trends-layering/">
+    <div class="post-thumb" style="background:var(--warm-soft)"><img src="/img/pins/fashion-pin-3-winter-color-palette.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="body"><div class="meta">Fashion · 6 min read</div><h3>Winter 2026 Fashion Trends: How to Layer Like You Mean It</h3><p class="muted" style="margin:0">Funnel necks, faux fur, rich jewel tones and smarter layering. The winter 2026 trends worth wearing, and how to style them with what you already own.</p></div></a><a class="card post-card" href="/blog/repeating-yourself-is-not-communication/">
+    <div class="post-thumb" style="background:var(--accent-soft)"><img src="/video/boundaries-poster.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="body"><div class="meta">Mindset &amp; Wellbeing · 5 min read</div><h3>When You Have to Repeat Yourself, It's Not Communication</h3><p class="muted" style="margin:0">Lessons I'm learning about boundaries, vulnerability and trust after a toxic relationship, and why you should only have to say it once.</p></div></a><a class="card post-card" href="/blog/cozy-glam-home-tour/">
+    <div class="post-thumb" style="background:var(--accent-soft)"><img src="/img/home-tour/01-gallery.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="body"><div class="meta">Home &amp; Organization · 5 min read</div><h3>Cozy Glam Home Tour: How to Make Your Space Feel Like You</h3><p class="muted" style="margin:0">Warm lights, soft textures and a little sparkle. A peek inside my home, plus easy ways to get the same cozy-glam feel.</p></div></a><a class="card post-card" href="/blog/clean-eating-without-the-overwhelm/">
+    <div class="post-thumb" style="background:var(--accent-soft)">🥦</div>
+    <div class="body"><div class="meta">Food · 6 min read</div><h3>Clean Eating Without the Overwhelm: A Real-Life Beginner's Guide</h3><p class="muted" style="margin:0">Clean eating isn't about perfection, cutting everything you love, or eating salad forever. It's about eating more real food, more often.</p></div></a></div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="eyebrow">Tools for your mindset</div><h2>Healing &amp; boundaries</h2>
+      <p class="muted" style="max-width:560px;margin-bottom:36px">The inner work behind every upgrade. A guided journal and an app for healthier relationships.</p>
+      <div class="grid-2"><div class="card"><div class="art journal"><span class="badge">Just released</span><img src="/journal-cover.jpg" alt="30-Day Healing Journey journal cover" style="position:absolute;top:8%;left:50%;transform:translateX(-50%);height:84%;width:auto;border-radius:4px;box-shadow:10px 12px 0 -2px color-mix(in srgb,var(--ink) 12%,transparent)"></div><div class="product-body">
+    <h3>30-Day Healing Journey</h3>
+    <div class="price" id="pr-journal">$12 <small>digital download</small></div>
+    <p class="muted">A guided journal for coming home to yourself after a hurtful relationship. Thirty days of gentle prompts to feel safe, tell the truth, reclaim your voice, and choose yourself.</p>
+    <ul class="checks"><li>30 daily prompts with writing space &amp; affirmations</li><li>4 themed weeks + weekly reflection pages</li><li>Daily mood check-in &amp; self-care tracker</li><li>42-page PDF: print at home or use on a tablet</li></ul>
+    
+    <button class="btn" style="width:100%" onclick="buy('journal')">Buy now</button>
+  </div></div><div class="card"><div class="art app"><span class="badge">New</span>
+    <div class="phone"><div class="screen"><b>Today's check-in</b><div class="chip">Energy: ●●●○○</div><div class="chip w">Need: quiet evening</div><b>Script</b><div class="chip">"I can't make it tonight, but I'd love to see you Saturday."</div><div class="chip w">Logged ✓</div></div></div></div><div class="product-body">
+    <h3>Boundary App</h3>
+    <div class="price" id="pr-app">$4.99 <small>one-time</small></div>
+    <p class="muted">Your pocket companion for healthier relationships with partners, family and friends: kind, clear scripts for hard conversations, a daily check-in, and a private log of your growth.</p>
+    <ul class="checks"><li>Script builder for partners, family, friends &amp; more</li><li>Daily relationship check-in</li><li>Relationship health check-up</li><li>Private: everything stays on your phone</li><li>Pay once, yours to keep. No subscription</li></ul>
+    
+    <button class="btn" style="width:100%" onclick="buy('app')">Buy the app</button>
+  </div></div></div>
+      <p style="margin-top:24px"><a href="/shop">Visit the full shop →</a></p>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="eyebrow">Words to live by</div><h2 style="margin-bottom:32px">Reminders for the journey</h2>
+      <div class="grid-3">
+      <div class="card quote-card"><div class="qmark">“</div><p class="quote">When someone shows you who they are, believe them.</p><p class="muted" style="margin:0">— Maya Angelou</p></div><div class="card quote-card"><div class="qmark">“</div><p class="quote">You will never be 100 percent ready to change. Don't wait for the perfect time. It will never come. Start today.</p></div><div class="card quote-card"><div class="qmark">“</div><p class="quote">We must be willing to let go of the life we have planned, so as to have the life that is waiting for us.</p><p class="muted" style="margin:0">— Joseph Campbell</p></div>
+      </div>
+    </div></section>
+    <section class="band"><div class="wrap ig-row">
+      <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" class="ig-photo"><img src="/img/selfie.jpg" alt="Selfie, follow on Instagram" loading="lazy"></a>
+      <div><div class="eyebrow">Let's connect</div><h2>Follow along</h2>
+        <p class="muted" style="max-width:460px">The real-time, unfiltered stuff: daily life, mindset, outfits, what I'm eating and how I'm moving. Come say hi.</p>
+        <div class="cta-row" style="margin-top:8px"><a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" class="btn">Instagram @livingwellmac</a><a href="https://www.pinterest.com/macpinterest0224/" target="_blank" rel="noopener" class="btn ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-3px;margin-right:6px"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.78-.17-1.98.03-2.83l1.18-5s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.15-1.88 3.15-4.59 0-2.4-1.72-4.08-4.19-4.08-2.85 0-4.53 2.14-4.53 4.36 0 .86.33 1.79.75 2.29.08.1.09.19.07.29l-.28 1.13c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.16 2.47 6.16 5.77 0 3.45-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.29-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.62A10 10 0 1 0 12 2z"></path></svg>Follow on Pinterest</a></div></div>
+    </div></section>
+    <section><div class="wrap"><div class="newsletter nl-free">
+    <img src="/img/free-guide.jpg" alt="3-Day Boundaries Reset free guide cover" class="nl-cover">
+    <div><div class="eyebrow" style="color:#bbb">Free guide</div><h2 style="color:inherit">The 3-Day Boundaries Reset</h2><p style="opacity:.85">Say it once. Mean it. Protect your peace. Get the free printable guide, plus one small upgrade for your life every Sunday.</p>
+    <form action="https://app.kit.com/forms/10255309/subscriptions" method="post" onsubmit="return subscribe(event)">
+      <input type="email" name="email_address" required="" placeholder="you@email.com" aria-label="Email">
+      <button class="btn" type="submit">Send me the guide</button>
+    </form>
+    <p style="opacity:.6;font-size:.8rem;margin:10px 0 0">No spam, ever. Unsubscribe anytime.</p></div>
+  </div></div></section></main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr">2026</span> <span class="brand">LivingWellMeg</span>. Made with care.<br><span style="font-size:.8rem">As an Amazon Associate I earn from qualifying purchases.</span></div>
+    <div><a href="/blog">Blog</a><a href="/shop">Shop</a><a href="/about">About</a><a id="contactLink" href="mailto:mac@livingwellmeg.com">Contact</a><a href="/privacy/">Privacy</a><a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" aria-label="Instagram" style="display:inline-flex;align-items:center;gap:6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg>@livingwellmac</a><a href="https://www.pinterest.com/macpinterest0224/" target="_blank" rel="noopener" aria-label="Pinterest" style="display:inline-flex;align-items:center;gap:6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.78-.17-1.98.03-2.83l1.18-5s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.15-1.88 3.15-4.59 0-2.4-1.72-4.08-4.19-4.08-2.85 0-4.53 2.14-4.53 4.36 0 .86.33 1.79.75 2.29.08.1.09.19.07.29l-.28 1.13c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.16 2.47 6.16 5.77 0 3.45-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.29-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.62A10 10 0 1 0 12 2z"></path></svg>Pinterest</a><a href="https://posh.mk/37BQ82Bhr8b" target="_blank" rel="noopener">Poshmark</a><a href="https://a.co/d/0e9THS70" target="_blank" rel="noopener sponsored">Amazon</a><a href="https://amzn.to/4f5OHCN" target="_blank" rel="noopener sponsored">Gift Guide</a></div>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   EDIT THIS SECTION — your brand, products, and blog posts
+   ============================================================ */
+const SITE = {
+  brand: "LivingWellMeg",
+  tagline: "Real life, unfiltered growth. Proof that investing in yourself changes everything.",
+  owner: "",
+  url: "https://livingwellmeg.com",
+  contactEmail: "mac@livingwellmeg.com",
+  // Paste your newsletter form action (Mailchimp, ConvertKit, Beehiiv…) here:
+  newsletterAction: "https://app.kit.com/forms/10255309/subscriptions",   // Kit form
+};
+
+// HOW TO ADD A PRODUCT: copy one block below, give it a new id, name, category, price,
+// blurb, features and its Stripe payment link in `checkoutUrl`. Products without a
+// checkoutUrl stay hidden. Optional: `image` (file name) for a product photo.
+const PRODUCTS = [
+  {
+    id: "journal",
+    category: "Journals & Guides", page: "journal",
+    type: "journal",
+    name: "30-Day Healing Journey",
+    badge: "Just released",
+    price: 12, compareAt: null, unit: "digital download",
+    blurb: "A guided journal for coming home to yourself after a hurtful relationship. Thirty days of gentle prompts to feel safe, tell the truth, reclaim your voice, and choose yourself.",
+    features: ["30 daily prompts with writing space & affirmations","4 themed weeks + weekly reflection pages","Daily mood check-in & self-care tracker","42-page PDF: print at home or use on a tablet"],
+    checkoutUrl: "https://buy.stripe.com/dRm14o2tz6He1Mz9tTaAw02",
+    variants: null,
+  },
+  {
+    id: "app",
+    category: "Apps", page: "app",
+    type: "app",
+    name: "Boundary App",
+    badge: "New",
+    price: 4.99, unit: "one-time",
+    blurb: "Your pocket companion for healthier relationships with partners, family and friends: kind, clear scripts for hard conversations, a daily check-in, and a private log of your growth.",
+    features: ["Script builder for partners, family, friends & more","Daily relationship check-in","Relationship health check-up","Private: everything stays on your phone","Pay once, yours to keep. No subscription"],
+    checkoutUrl: "https://buy.stripe.com/14AbJ28RXd5CfDpgWlaAw01",
+    variants: null,
+  },
+  {
+    id: "bundle",
+    category: "Bundles",
+    type: "journal",
+    name: "Journal + App Bundle",
+    badge: "Save $2",
+    price: 14.99, compareAt: 16.99, unit: "+ $5 shipping",
+    blurb: "The printed journal plus the Boundary App. Write it down, then carry it with you.",
+    features: ["The printed LivingWellMeg Journal","Boundary App, yours to keep","$5 flat-rate shipping"],
+    checkoutUrl: "",
+    variants: null,
+  },
+];
+
+const TOPICS = [
+  {name:"Food", emoji:"🥗", color:"var(--accent-soft)", blurb:"Simple upgrades to how you eat, without dieting."},
+  {name:"Fitness", emoji:"💪", color:"var(--warm-soft)", blurb:"Movement that fits real life and real energy levels."},
+  {name:"Home & Organization", emoji:"🏡", color:"var(--accent-soft)", blurb:"A calmer space, one small reset at a time."},
+  {name:"Fashion", emoji:"👗", color:"var(--warm-soft)", blurb:"Getting dressed as an act of confidence."},
+  {name:"Mindset & Wellbeing", emoji:"🌿", color:"var(--accent-soft)", blurb:"Boundaries, healing and choosing yourself."},
+];
+const topicOf = t => TOPICS.find(x=>x.name===t) || TOPICS[4];
+
+// Shops on other sites (opened in a new tab)
+const EXTERNAL_SHOPS = [
+  {
+    id: "poshmark", category: "Fashion", emoji: "👗",
+    name: "Shop My Closet on Poshmark",
+    blurb: "Pre-loved pieces from my own closet. Fashion has always been my passion, and now you can shop my favorites.",
+    url: "https://posh.mk/37BQ82Bhr8b", button: "Shop my closet", badge: "Poshmark", label: "Shop my closet",
+  },
+  {
+    id: "amazon", category: "Amazon Favorites", emoji: "🛍️",
+    name: "Shop My Amazon Favorites",
+    blurb: "The things I actually use and love for my kitchen, workouts, home and style, all in one place.",
+    url: "https://a.co/d/0e9THS70", button: "Shop my favorites", badge: "Amazon", label: "My favorites",
+  },
+  {
+    id: "amazon-kitchen", category: "Amazon Favorites", emoji: "🥦",
+    name: "Clean Eating Kitchen",
+    blurb: "The kitchen basics that make eating real food easier: meal prep, storage, and simple tools.",
+    url: "https://www.amazon.com/shop/influencer-5ce9e34c/list/1FI7WR1D7N4G?tag=megancallan0b-20", button: "Shop the kitchen list", badge: "Amazon", label: "Clean eating",
+  },
+  {
+    id: "amazon-home", category: "Amazon Favorites", emoji: "🕯️",
+    name: "Cozy Glam Home",
+    blurb: "Warm lights, soft textures and a little sparkle. Everything I use to make my home feel cozy and glam.",
+    url: "https://amzn.to/4tmTUMl", button: "Shop the home list", badge: "Amazon", label: "Cozy glam home",
+  },
+  {
+    id: "amazon-winter-fashion", category: "Amazon Favorites", emoji: "🧥",
+    name: "Winter 2026 Fashion Trends",
+    blurb: "Funnel-neck coats, faux fur, leopard print, rich jewel tones and cozy knits. This season's trends in one place.",
+    url: "https://amzn.to/4jc7aAf", button: "Shop winter trends", badge: "Amazon", label: "Winter trends",
+  },
+  {
+    id: "amazon-holiday", category: "Amazon Favorites", emoji: "🎁",
+    name: "Holiday Gifts & Cozy Season",
+    blurb: "Gift ideas for everyone on your list, plus cozy things for yourself this season.",
+    url: "https://amzn.to/4f5OHCN", button: "Shop holiday gifts", badge: "Holiday", label: "Gift guide",
+  },
+];
+const AMAZON_URL = "https://a.co/d/0e9THS70";
+// Amazon lists matched to blog topics (falls back to the whole storefront)
+const AMAZON_LISTS = {
+  "Food": {url:"https://www.amazon.com/shop/influencer-5ce9e34c/list/1FI7WR1D7N4G?tag=megancallan0b-20", name:"Clean Eating Kitchen"},
+};
+const amazonFor = tag => AMAZON_LISTS[tag] || (["Food","Fitness","Home & Organization"].includes(tag) ? {url:AMAZON_URL, name:"Amazon favorites"} : null);
+
+const POSTS = [
+  {
+    slug: "morning-devotions-time-with-god",
+    title: "My Morning Devotions: Coffee, My Bible and Time with God",
+    date: "2026-12-05", tag: "Mindset & Wellbeing", emoji: "🙏", read: 5, image: "/img/pins/pin-morning-devotions.png",
+    excerpt: "How I start my mornings: coffee, my Bible, prayer and a few quiet minutes with God before the day gets loud. A simple devotion routine you can try.",
+    body: `
+<p>Before my phone, before the to-do list, before the day gets loud, I try to give my first few minutes to God. Some mornings it's twenty minutes. Some mornings it's five. Either way, it's become the part of my day that keeps me grounded.</p>
+<p>This morning I shared a little of it on <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener">Instagram</a>: coffee, my Bible and some quiet time in prayer. A few of you asked what my routine looks like, so here it is.</p>
+<figure class="post-fig"><img src="/img/pins/pin-morning-devotions.png" alt="Morning time with God: a simple devotion routine with coffee, scripture, prayer and journaling" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>My simple morning devotion routine</h2>
+
+<h3>1. Pour the coffee ☕</h3>
+<p>I make my coffee and sit in the same cozy spot every morning. Having a "spot" sounds small, but it tells my mind: <em>this is quiet time.</em> I leave my phone in another room or face down.</p>
+
+<h3>2. Be still for a minute</h3>
+<p>Before I open anything, I take a few deep breaths and just get quiet. Sometimes I simply pray, <em>"God, I'm here. Speak to me today."</em></p>
+<blockquote>"Be still, and know that I am God." Psalm 46:10</blockquote>
+
+<h3>3. Read a little scripture</h3>
+<p>You don't have to read a whole book of the Bible in one sitting. I read a short passage, a chapter, or even a few verses, slowly. If you're not sure where to start, the <strong>Psalms</strong> or the <strong>Gospel of John</strong> are beautiful places to begin.</p>
+<p>As I read, I ask myself:</p>
+<ul>
+<li>What does this show me about God?</li>
+<li>What is one thing I can carry into today?</li>
+</ul>
+
+<h3>4. Pray</h3>
+<p>My prayers aren't fancy. I talk to God like I'd talk to someone who loves me. If I don't know what to say, I use a simple pattern:</p>
+<ul>
+<li><strong>Thank:</strong> what am I grateful for this morning?</li>
+<li><strong>Surrender:</strong> what am I worried about that I can hand over?</li>
+<li><strong>Ask:</strong> what do I need help with today, for me or for someone I love?</li>
+<li><strong>Listen:</strong> a minute of quiet, just being with Him.</li>
+</ul>
+
+<h3>5. Write one thing down</h3>
+<p>I jot one verse, one prayer or one thought in my journal. Looking back at these pages later reminds me how faithful God has been, even in the seasons that felt heavy.</p>
+
+<h2>When you miss a day</h2>
+<p>Some mornings I oversleep. Some mornings life happens. Missing a day doesn't mean you've failed, and God isn't keeping score. Just come back tomorrow. This time is about relationship, not perfection.</p>
+
+<h2>Devotion prompts to start with</h2>
+<ul>
+<li>Where did I see God's goodness this week?</li>
+<li>What am I holding onto that I need to give to Him?</li>
+<li>What does this verse tell me about who I am?</li>
+<li>Who can I pray for today?</li>
+</ul>
+<blockquote>"His mercies are new every morning." Lamentations 3:22–23</blockquote>
+<p>If you want somewhere to write your reflections, my <a href="/shop/journal/">30-Day Healing Journey</a> journal has daily prompts and space to process, and it pairs beautifully with your morning quiet time.</p>
+<p>I'd love to hear how you spend time with God. Come say hi on <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener">Instagram @livingwellmac</a>. 🤍</p>`
+  },
+  {
+    slug: "30-minute-gym-glute-workout",
+    title: "My 30-Minute Gym Workout for Building Your Booty",
+    date: "2026-12-03", tag: "Fitness", emoji: "🍑", read: 6, image: "/img/pins/pin-glute-workout.png",
+    excerpt: "My exact gym glute workout: low bar back squats, goblet squats, curtsy lunges, a stair stepper warm-up and a stretch, with the weights I use.",
+    body: `
+<p>No fancy equipment, no two-hour gym sessions. This is my exact <strong>gym glute workout</strong>, with the weights I use: a stair stepper warm-up, low bar back squats, goblet squats, curtsy lunges and a stretch to finish.</p>
+<figure class="post-fig"><img src="/img/pins/pin-glute-workout.png" alt="Gym glute workout: stair stepper warm-up, low bar back squats, goblet squats, curtsy lunges, stretch" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>The workout at a glance</h2>
+<ul>
+<li><strong>Warm-up:</strong> stair stepper, 10 minutes</li>
+<li><strong>Low bar back squats:</strong> 15 lb plate on each side · 3 sets × 10 reps</li>
+<li><strong>Goblet squats:</strong> 25 lb · 3 sets × 10 reps</li>
+<li><strong>Curtsy lunges:</strong> 20 lb · 3 sets × 10 left + 10 right</li>
+<li><strong>Stretch:</strong> 5 minutes</li>
+</ul>
+<p>Rest <strong>90 seconds</strong> between every set.</p>
+
+<h2>Warm-up: stair stepper (10 minutes)</h2>
+<p>Start at an easy pace and build up so you're warm and breathing a little harder by the end.</p>
+<ul>
+<li><strong>Don't lean</strong> on the handrails. Stand tall and hold them lightly, if at all.</li>
+<li>Push through your whole foot and squeeze your glute with each step. This wakes your glutes up before you load them.</li>
+</ul>
+
+<h2>1. Low bar back squats: 3 × 10</h2>
+<p><strong>Weight I use:</strong> a 15 lb plate on each side of the bar.</p>
+<ul>
+<li>Set the bar <strong>lower on your back</strong>, across the back of your shoulders (not on your neck). This lets you sit your hips back more, which puts more work into your glutes.</li>
+<li>Feet about shoulder-width, toes slightly out.</li>
+<li>Hinge your hips back and lean your chest forward slightly as you lower, keeping your back flat.</li>
+<li>Drive through your heels and <strong>squeeze your glutes</strong> at the top.</li>
+</ul>
+<p>Rest 90 seconds between sets.</p>
+
+<h2>2. Goblet squats: 3 × 10</h2>
+<p><strong>Weight I use:</strong> a 25 lb dumbbell or kettlebell, held at your chest.</p>
+<ul>
+<li>Take a slightly wider stance.</li>
+<li>Lower slowly, about <strong>3 seconds down</strong>, keeping your chest up.</li>
+<li>Pause for a second at the bottom, then stand up strong.</li>
+</ul>
+<p>Rest 90 seconds between sets.</p>
+
+<h2>3. Curtsy lunges: 3 × 10 each leg</h2>
+<p><strong>Weight I use:</strong> 20 lb. Do 10 on the left, then 10 on the right. That's one set.</p>
+<ul>
+<li>Step one leg <strong>behind and across</strong> the other, like a curtsy.</li>
+<li>Lower until your front thigh is close to parallel.</li>
+<li>Push through your <strong>front heel</strong> to stand. You'll feel this one in the side of your glute.</li>
+</ul>
+<p>Rest 90 seconds between sets.</p>
+
+<h2>4. Stretch: 5 minutes</h2>
+<p>Hold each stretch about 30 seconds per side:</p>
+<ul>
+<li><strong>Figure-4 stretch</strong> (lying or seated): glutes</li>
+<li><strong>Pigeon pose</strong>: glutes and hips</li>
+<li><strong>Kneeling hip flexor stretch</strong>: front of the hips, which get tight from squats</li>
+<li><strong>Hamstring stretch</strong>: back of the legs</li>
+</ul>
+
+<h2>Tips to actually see progress</h2>
+<ul>
+<li><strong>Start with a weight that works for you.</strong> These are the weights I use. Go lighter if your form breaks, and heavier if the last few reps feel easy.</li>
+<li><strong>Do it 2–3 times a week</strong>, with a rest day in between for your glutes.</li>
+<li><strong>Add a little weight or a rep</strong> every week or two. That steady challenge is what helps build muscle.</li>
+<li><strong>Focus on the squeeze.</strong> Slow, controlled reps beat fast, sloppy ones.</li>
+<li><strong>Fuel it:</strong> get enough protein and sleep. Your muscles grow while you recover.</li>
+</ul>
+<blockquote>Consistency beats intensity. A few times a week adds up.</blockquote>
+<p><em>Listen to your body, and check with a doctor or trainer before starting a new routine, especially if you have an injury or health condition. If something hurts (not just burns), stop.</em></p>`
+  },
+  {
+    slug: "winter-2026-fashion-trends-layering",
+    title: "Winter 2026 Fashion Trends: How to Layer Like You Mean It",
+    date: "2026-11-29", tag: "Fashion", emoji: "🧥", read: 6, image: "/img/pins/fashion-pin-3-winter-color-palette.png",
+    amazon: {url:"https://amzn.to/4jc7aAf", name:"winter trends on Amazon"},
+    excerpt: "Funnel necks, faux fur, rich jewel tones and smarter layering. The winter 2026 trends worth wearing, and how to style them with what you already own.",
+    body: `
+<p>Winter dressing is having a moment. This season is all about <strong>texture, rich color and smart layering</strong>: fewer pieces, worn better. Here are the winter 2026 trends I'm loving, and how to wear them in real life.</p>
+<figure class="post-fig"><img src="/img/pins/fashion-pin-1-winter-2026-trends.png" alt="6 winter 2026 fashion trends worth wearing" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>1. The funnel-neck coat</h2>
+<p>High necklines and structured shapes are the outerwear story this winter. A funnel-neck coat looks polished with almost no effort, and it keeps the cold out without a bulky scarf.</p>
+<p><strong>Wear it with:</strong> slim knit, straight jeans and ankle boots.</p>
+
+<h2>2. A little faux fur goes a long way</h2>
+<p>Faux fur trims on collars and cuffs, fluffy scarves and stoles are everywhere. You don't need a full fur coat. One faux fur scarf instantly makes a simple outfit feel more glam.</p>
+
+<h2>3. Animal print, especially leopard and zebra</h2>
+<p>Animal print shows up on coats, trousers and accessories. Treat it like a neutral: pair a leopard skirt or scarf with black, cream or chocolate brown and let it be the star.</p>
+
+<h2>4. Rich, deep colors</h2>
+<p>The palette has moved from bright brights to moodier, richer shades:</p>
+<ul>
+<li><strong>Bottle green</strong></li>
+<li><strong>Plum and aubergine</strong></li>
+<li><strong>Scarlet and deep red</strong></li>
+<li><strong>Cobalt blue</strong></li>
+<li><strong>Chocolate brown</strong> (especially in faux leather)</li>
+</ul>
+<p>Not ready for head-to-toe color? Start with one piece: a plum sweater, a red bag or a cobalt scarf.</p>
+<figure class="post-fig"><img src="/img/pins/fashion-pin-3-winter-color-palette.png" alt="Winter 2026 color palette: bottle green, plum, scarlet, cobalt, chocolate, cream" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>5. Statement knits: argyle and patterned sweaters</h2>
+<p>Patterned knits (argyle, jacquard and geometric) are back in a big way, along with cozy cocoon shapes and bubble sleeves. A statement sweater is the easiest way to make jeans feel new.</p>
+
+<h2>6. Slim tailoring and tailored trousers</h2>
+<p>Structured blazers and tailored trousers aren't just for the office anymore. Pair tailored pants with a chunky knit or a faux fur scarf to soften them.</p>
+
+<div class="card" style="padding:24px 26px;margin:1.8em 0;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:220px"><b>Shop the winter 2026 trends</b><br><span class="muted" style="font-size:.92rem">Funnel necks, faux fur, leopard and cozy knits, all in one list.</span></div><a class="btn" href="https://amzn.to/4jc7aAf" target="_blank" rel="noopener sponsored">Shop the list ↗</a></div>
+<h2>How to layer this winter: 5 easy formulas</h2>
+<p>Layering in 2026 is less about piling on and more about making each piece work harder.</p>
+<figure class="post-fig"><img src="/img/pins/fashion-pin-2-layering-formulas.png" alt="5 winter layering formulas" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+<ol>
+<li><strong>Sweater over a crisp shirt:</strong> let the collar and cuffs peek out. Instantly polished.</li>
+<li><strong>Skirt over pants:</strong> a slip or midi skirt over slim trousers or leggings. Warm, and very of-the-moment.</li>
+<li><strong>Tonal layers:</strong> cream, beige, grey or chocolate in different textures (knit, wool, faux leather). Same color, different textures = depth without effort.</li>
+<li><strong>Oversized over fitted:</strong> a big coat or chunky sweater over slim pants or a fitted dress keeps your shape.</li>
+<li><strong>One statement layer:</strong> keep everything simple, then add one standout piece: faux fur scarf, leopard coat or a red bag.</li>
+</ol>
+
+<h2>Shop your closet first</h2>
+<p>Before you buy anything, pull out what you already have. Chances are you own a sweater, a button-down, a great coat and some jeans. Those four pieces plus one trend item is all you need for a fresh winter wardrobe.</p>
+<blockquote>Getting dressed with intention is a small daily act of self-respect.</blockquote>
+<p>Love a pre-loved find? Some of my favorite pieces are in my Poshmark closet below.</p>`
+  },
+  {
+    slug: "repeating-yourself-is-not-communication",
+    title: "When You Have to Repeat Yourself, It's Not Communication",
+    date: "2026-11-29", tag: "Mindset & Wellbeing", emoji: "🗣️", read: 5, image: "/video/boundaries-poster.jpg",
+    excerpt: "Lessons I'm learning about boundaries, vulnerability and trust after a toxic relationship, and why you should only have to say it once.",
+    body: `
+<figure class="post-video"><video controls playsinline preload="none" poster="/video/boundaries-poster.jpg"><source src="/video/boundaries.mp4" type="video/mp4">Your browser can't play this video. Watch it on Instagram @livingwellmac.</video><figcaption>Watch: what I'm learning about boundaries (3 min)</figcaption></figure>
+<p>I want to talk about something I'm learning and growing through right now. If you're coming out of any kind of long-term toxic relationship, I hope this brings you a little more peace.</p>
+<blockquote>When you have to repeat yourself to someone, it is not communication. At that point, it's self-abandonment.</blockquote>
+<p>Trust me, I've been there. I know it.</p>
+
+<h2>1. Listen to your gut</h2>
+<p>Your gut usually knows on day one. When something tells you it's not a good match, believe it, even when it would be easier not to. It's so easy to get wrapped up in someone and talk yourself out of what you already felt.</p>
+
+<h2>2. Vulnerability is good. Trust is earned.</h2>
+<p>It's definitely okay to be vulnerable. Vulnerability is never a bad thing. But don't give too much up front. Let yourself ease into it, and remember that trust is something people earn over time.</p>
+
+<h2>3. Build your own security first</h2>
+<p>Anyone who's been in a toxic situation knows that insecurity can follow you. That's why the work matters: building your own security and self-worth before you step into something new. The right person will accept your vulnerability and take care of it, but you also have to do your part.</p>
+
+<h2>4. Watch how they handle your vulnerability</h2>
+<blockquote>If anyone ever weaponizes your vulnerabilities or your insecurities against you, or makes you question your reality, they are not right for you.</blockquote>
+<p>The right partner will sit down with you, communicate, and try to understand you. They will never use what you shared against you. And not everything is your fault.</p>
+
+<h2>5. Say it once, calmly, then decide</h2>
+<p>Here's what I'm practicing now:</p>
+<ol>
+<li><strong>Set the boundary once.</strong> Say what you need clearly.</li>
+<li><strong>If it's crossed, repeat it calmly, one time.</strong> Something like: <em>"I don't feel comfortable with that,"</em> or <em>"I wish we could do it this way."</em></li>
+<li><strong>If they don't care to change, walk away.</strong></li>
+</ol>
+<p>I used to be the person who kept communicating, rehashing and over-communicating. Then I'd get angry, and that anger got labeled as me being "too emotional," when really I was hurt and felt disrespected. Moving forward, I'm not repeating that history.</p>
+
+<h2>Don't beg. Don't stay in the cycle.</h2>
+<p>You have to have love for yourself. The right person, in the right context, will understand where you're coming from. If they don't want to, and they're using it against you, you get to make a decision: move forward, or stay in a cycle that will not change.</p>
+<blockquote>Someone who weaponizes the vulnerability you give them is not a good partner. They don't care about you.</blockquote>
+<p>I hope this helps. 🤍</p>
+<p><em>Need help finding the words to say it once, calmly? The <a href="/shop/app/">Boundary App</a> has a script builder for exactly that. Watch the video version on <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener">Instagram @livingwellmac</a>.</em></p>
+<p class="muted" style="font-size:.9rem">If you're in a relationship where you feel unsafe, free and confidential help is available 24/7: call or text <a href="tel:988">988</a>, or call the National Domestic Violence Hotline at <a href="tel:18007997233">1-800-799-7233</a>.</p>`
+  },
+  {
+    slug: "cozy-glam-home-tour",
+    title: "Cozy Glam Home Tour: How to Make Your Space Feel Like You",
+    date: "2026-11-29", tag: "Home & Organization", emoji: "🕯️", read: 5, image: "/img/home-tour/01-gallery.jpg",
+    amazon: {url:"https://amzn.to/4tmTUMl", name:"Cozy Glam Home list"},
+    excerpt: "Warm lights, soft textures and a little sparkle. A peek inside my home, plus easy ways to get the same cozy-glam feel.",
+    body: `
+<p>Your home should feel like a soft place to land. Mine is a mix of cozy and glam: warm lights, soft textures, a little sparkle, and lots of personality. Here's a peek inside, plus how to get the same feel in your own space without starting over.</p>
+<figure class="post-fig"><img src="/img/home-tour/01-gallery.jpg" alt="Living room gallery wall with framed prints and a round wall shelf" loading="lazy"><figcaption>A gallery wall makes any room feel personal.</figcaption></figure>
+<h2>1. Lighting changes everything</h2>
+<p>If you change one thing, change your lighting. Overhead lights feel harsh at night. Layer in soft, warm light instead: <strong>LED strip lights</strong> under cabinets, <strong>string or fairy lights</strong>, a <strong>neon sign</strong> for personality, and <strong>flameless candles</strong> on a timer so the room glows on its own every evening.</p>
+<figure class="post-fig"><img src="/img/home-tour/03-neon.jpg" alt="Bar corner with neon cowboy hat sign and heart string lights" loading="lazy"><figcaption>A neon sign and heart string lights turn a plain corner into a moment.</figcaption></figure>
+<figure class="post-fig"><img src="/img/home-tour/05-table.jpg" alt="Kitchen with purple LED strip lights and a glowing tree on the table" loading="lazy"><figcaption>LED strip lights under the cabinets set the mood at night.</figcaption></figure>
+<h2>2. Make one wall the star</h2>
+<p>A <strong>gallery wall</strong> is the fastest way to make a room feel like you. Mix black frames with a few gold ones, and add one statement piece like a <strong>round metal wall shelf</strong>. Style it with faux flowers, candles and a few favorite objects.</p>
+<figure class="post-fig"><img src="/img/home-tour/02-shelf.jpg" alt="Round wall shelf styled with faux flowers, candles and decor books" loading="lazy"><figcaption>Faux flowers, candles and a few favorite pieces.</figcaption></figure>
+<h2>3. Pile on the soft textures</h2>
+<p>Cozy is all about texture. Layer <strong>faux fur throws</strong>, <strong>velvet and fuzzy pillows</strong> in a few shades of grey and black, and a <strong>knit blanket</strong> you actually want to curl up in. A bold rug like <strong>cowhide or leopard print</strong> adds instant personality.</p>
+<figure class="post-fig"><img src="/img/home-tour/04-lounge.jpg" alt="Sofa layered with grey and black pillows and throws" loading="lazy"><figcaption>Layered pillows and throws in a tight color palette.</figcaption></figure>
+<h2>4. A bedroom that feels like a retreat</h2>
+<p>Keep the bedding <strong>all white or light</strong> and let soft details do the work: a statement <strong>wall flower arrangement</strong> above the bed, a candle on the nightstand, and warm lighting. It instantly feels calm.</p>
+<figure class="post-fig"><img src="/img/home-tour/06-bedroom.jpg" alt="Bedroom with white bedding and pink paper flowers on the wall" loading="lazy"><figcaption>Paper flowers above the bed make a soft statement.</figcaption></figure>
+<h2>5. Treat your closet like a boutique</h2>
+<p>Display what you love. <strong>Hats on wall hooks</strong>, <strong>shoes on open shelves</strong>, <strong>clear storage boxes</strong> for bags and accessories, and <strong>matching velvet hangers</strong> make getting dressed feel special every day.</p>
+<figure class="post-fig"><img src="/img/home-tour/07-hats.jpg" alt="Closet with hats hanging on the wall and shoes on shelves" loading="lazy"><figcaption>Hats on the wall double as decor.</figcaption></figure>
+<figure class="post-fig"><img src="/img/home-tour/08-closet.jpg" alt="Organized closet with clear storage boxes and matching hangers" loading="lazy"><figcaption>Clear boxes and matching hangers keep it tidy.</figcaption></figure>
+<h2>Start small</h2>
+<p>You don't need to redo your whole home. Pick one corner and give it warm light, one soft texture and one thing that makes you smile. That's how a space starts to feel like yours.</p>
+<blockquote>Your home doesn't need to be perfect. It needs to feel like you.</blockquote>
+<p>Shop the lights, throws, shelves and organizers I love in my Amazon favorites below.</p>`
+  },
+  {
+    slug: "clean-eating-without-the-overwhelm",
+    title: "Clean Eating Without the Overwhelm: A Real-Life Beginner's Guide",
+    date: "2026-11-28", tag: "Food", emoji: "🥦", read: 6,
+    excerpt: "Clean eating isn't about perfection, cutting everything you love, or eating salad forever. It's about eating more real food, more often.",
+    body: `
+<p>"Clean eating" can sound intimidating, like you need a green juice, a perfect meal plan and zero fun. You don't. At its simplest, clean eating means this:</p>
+<blockquote>Eat more food that grew, swam, walked or came from the ground, and less food that came from a factory.</blockquote>
+<p>That's it. No points, no counting, no guilt. Here's how to start without overwhelming yourself.</p>
+
+<h2>1. Aim for 80/20, not 100%</h2>
+<p>If 80% of what you eat is real, whole food, the other 20% can be birthday cake, pizza night, or the snack you grabbed on a crazy day. Perfection is what makes people quit. Consistency is what changes things.</p>
+
+<h2>2. Start with five simple swaps</h2>
+<ul>
+<li><strong>Soda</strong> → sparkling water with lemon, lime or berries</li>
+<li><strong>Sugary cereal</strong> → oatmeal with fruit and a spoon of nut butter</li>
+<li><strong>Chips</strong> → air-popped popcorn, nuts, or veggies with hummus</li>
+<li><strong>White bread</strong> → whole grain bread or a wrap</li>
+<li><strong>Flavored coffee creamer</strong> → milk plus a little cinnamon or vanilla</li>
+</ul>
+<p>Don't do all five this week. Pick one. When it feels normal, add the next.</p>
+<figure class="post-fig"><img src="/img/pins/food-pin-2-5-easy-food-swaps.png" alt="5 easy healthy food swaps" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>3. Build every plate the same easy way</h2>
+<p>No recipes required. Fill your plate with:</p>
+<ul>
+<li><strong>Half veggies</strong> (roasted, raw, sautéed, frozen all count)</li>
+<li><strong>A quarter protein</strong> (chicken, fish, eggs, turkey, tofu, beans)</li>
+<li><strong>A quarter smart carbs</strong> (sweet potato, rice, quinoa, whole grain pasta)</li>
+<li><strong>A little healthy fat</strong> (avocado, olive oil, nuts, cheese)</li>
+</ul>
+<figure class="post-fig"><img src="/img/pins/food-pin-3-build-a-healthy-plate.png" alt="How to build a healthy plate: half veggies, a quarter protein, a quarter smart carbs" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>4. Read the ingredient list, not just the front of the box</h2>
+<p>Boxes say "healthy" and "natural" all the time. Flip it over instead:</p>
+<ul>
+<li>A <strong>short ingredient list</strong> with words you recognize is usually a good sign.</li>
+<li>If <strong>sugar</strong> (or syrup, or anything ending in "-ose") is one of the first three ingredients, it's more of a treat.</li>
+</ul>
+
+<h2>5. Shop the edges of the store</h2>
+<p>Produce, meat and fish, eggs and dairy are usually around the outside of the grocery store. Spend most of your time and money there, then grab pantry basics from the middle aisles: oats, rice, beans, canned tomatoes, nuts and spices.</p>
+
+<h2>A simple starter grocery list</h2>
+<ul>
+<li>Eggs, Greek yogurt, chicken or salmon</li>
+<li>Spinach, bell peppers, broccoli, onions, sweet potatoes</li>
+<li>Berries, bananas, lemons, apples</li>
+<li>Oats, brown rice or quinoa, whole grain bread</li>
+<li>Avocados, olive oil, almonds, natural peanut butter</li>
+<li>Frozen veggies and frozen fruit (cheap, fast and just as good)</li>
+</ul>
+<figure class="post-fig"><img src="/img/pins/food-pin-1-clean-eating-grocery-list.png" alt="Clean eating grocery list for beginners" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+
+<h2>What an easy clean day can look like</h2>
+<ul>
+<li><strong>Breakfast:</strong> scrambled eggs with spinach, plus fruit</li>
+<li><strong>Lunch:</strong> big salad or bowl with chicken, veggies, rice and avocado</li>
+<li><strong>Snack:</strong> apple with peanut butter, or Greek yogurt and berries</li>
+<li><strong>Dinner:</strong> salmon, roasted sweet potato and broccoli</li>
+<li><strong>All day:</strong> water, water, water</li>
+</ul>
+
+<h2>6. Prep just one thing</h2>
+<p>You don't need a Sunday spent cooking for six hours. Wash your fruit, cook one batch of rice, or roast one tray of veggies. One prepped thing makes the healthy choice the easy choice on a busy night.</p>
+
+<h2>Be kind to yourself</h2>
+<p>Some days you'll eat beautifully. Some days you'll eat cereal for dinner. Both are part of real life. Clean eating isn't a test you pass or fail. It's a way of taking care of yourself, one meal at a time.</p>
+<blockquote>You're not starting over every Monday. You're just picking up where you left off.</blockquote>
+<p><em>This post is for general inspiration, not medical or nutrition advice. If you have a health condition, allergies or specific dietary needs, check with your doctor or a registered dietitian.</em></p>`
+  },
+  {
+    slug: "upgrade-your-plate",
+    title: "5 Easy Ways to Upgrade Your Plate (No Diet Required)",
+    date: "2026-11-27", tag: "Food", emoji: "🥗", read: 4,
+    excerpt: "You don't need a meal plan or a whole new grocery list. Start by adding, not taking away.",
+    body: `
+<p>Eating better doesn't have to mean cutting everything you love. The easiest upgrades are about <strong>adding</strong>, not restricting.</p>
+<h2>1. Add a protein</h2>
+<p>Eggs with breakfast, Greek yogurt as a snack, beans or chicken on a salad. Protein helps meals keep you full longer.</p>
+<h2>2. Add one color</h2>
+<p>Toss spinach into pasta, berries into oatmeal, peppers into eggs. One extra color at each meal adds up fast.</p>
+<h2>3. Drink water first</h2>
+<p>Keep a water bottle where you can see it and have a glass before your morning coffee.</p>
+<h2>4. Swap one thing</h2>
+<p>Pick a single swap this week, like sparkling water for one soda, or a homemade lunch for one takeout. Just one.</p>
+<h2>5. Prep one thing</h2>
+<p>Wash fruit, cook a batch of rice, or chop veggies on Sunday. Future you will thank you on a busy Wednesday.</p>
+<blockquote>Small upgrades, repeated, beat a perfect plan you can't keep.</blockquote>`
+  },
+  {
+    slug: "20-minute-workout-low-energy-days",
+    title: "The 20-Minute Workout for Days You Don't Feel Like It",
+    date: "2026-11-25", tag: "Fitness", emoji: "💪", read: 5,
+    excerpt: "No gym, no equipment, no pressure. Just 20 minutes that count.",
+    body: `
+<p>Some days the motivation just isn't there. That's normal. On those days, the goal isn't a perfect workout. It's showing up for yourself.</p>
+<h2>The workout</h2>
+<p>Do each move for <strong>40 seconds</strong>, rest for <strong>20 seconds</strong>, and repeat the whole circuit <strong>4 times</strong>.</p>
+<figure class="post-fig"><img src="/img/pins/pin-2-20-minute-workout.png" alt="20-minute no-equipment workout" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+<ol>
+<li><strong>Squats:</strong> sit back like there's a chair behind you.</li>
+<li><strong>Push-ups:</strong> on your knees or against a counter is completely fine.</li>
+<li><strong>Glute bridges:</strong> lie on your back, feet flat, and lift your hips.</li>
+<li><strong>Reverse lunges:</strong> step back, alternating legs.</li>
+<li><strong>Plank:</strong> on your forearms, knees down if you need to.</li>
+</ol>
+<h2>Make it easier to start</h2>
+<p>Lay out your clothes the night before. Put on one song you love. Tell yourself you only have to do one round. Most days, you'll keep going.</p>
+<p><em>Listen to your body, and check with a doctor before starting something new if you have an injury or health condition.</em></p>`
+  },
+  {
+    slug: "15-minute-daily-reset",
+    title: "Reset Your Space in 15 Minutes a Day",
+    date: "2026-11-22", tag: "Home & Organization", emoji: "🏡", read: 4,
+    excerpt: "A calm home isn't about a big weekend clean. It's a tiny daily reset.",
+    body: `
+<p>Your space affects your mind. When everything feels chaotic, a small reset can make home feel like a soft place to land again.</p>
+<h2>The 15-minute reset</h2>
+<ol>
+<li><strong>Clear one surface (5 min).</strong> The kitchen counter, your nightstand, or the entry table. Just one.</li>
+<li><strong>Dishes and trash (5 min).</strong> Load the dishwasher, take out anything that's full.</li>
+<li><strong>Prep tomorrow (5 min).</strong> Lay out an outfit, pack your bag, set out your water bottle.</li>
+</ol>
+<h2>Give everything a home</h2>
+<p>Clutter usually means something doesn't have a place to live. Keys, mail, chargers: pick one spot for each and stick to it.</p>
+<blockquote>You don't need a perfect home. You need a home that supports you.</blockquote>`
+  },
+  {
+    slug: "capsule-wardrobe-that-feels-like-you",
+    title: "Build a Wardrobe That Makes You Feel Like You",
+    date: "2026-11-20", tag: "Fashion", emoji: "👗", read: 5,
+    excerpt: "Getting dressed should feel good. Here's how to build a closet you actually love wearing.",
+    body: `
+<p>A full closet and "nothing to wear" usually means your clothes don't match your life right now. Let's fix that without buying a whole new wardrobe.</p>
+<h2>1. Start with how you want to feel</h2>
+<p>Confident? Comfortable? Put-together? Pick three words. Every piece you keep or buy should match at least one.</p>
+<h2>2. Do a closet edit</h2>
+<p>Pull out anything that doesn't fit, needs repair, or you haven't worn in a year. Donate, sell or tailor it.</p>
+<h2>3. Find your base colors</h2>
+<p>Choose two or three neutrals that you love (black, cream, denim, olive) and build around them. Add color through accessories.</p>
+<h2>4. Invest in the basics</h2>
+<p>Great jeans, a white tee, a cozy sweater, a jacket you love. Basics make everything else easier to style.</p>
+<blockquote>Getting dressed with intention is a small daily act of self-respect.</blockquote>`
+  },
+  {
+    slug: "sunday-reset-routine",
+    title: "A Sunday Reset Routine for a Calmer Week",
+    date: "2026-11-16", tag: "Mindset & Wellbeing", emoji: "☕", read: 5,
+    excerpt: "One hour on Sunday that upgrades your food, fitness, space, style and mindset for the week ahead.",
+    body: `
+<p>A Sunday reset pulls everything together: food, fitness, your space, your style and your mindset. You don't need to do it all. Pick what helps.</p>
+<ul>
+<li><strong>Food:</strong> plan three dinners and prep one snack.</li>
+<li><strong>Fitness:</strong> put two or three workouts on your calendar like appointments.</li>
+<li><strong>Home:</strong> fresh sheets, a quick tidy, and an empty sink.</li>
+<li><strong>Fashion:</strong> plan Monday's outfit so the week starts easy.</li>
+<li><strong>Mindset:</strong> journal for ten minutes. What do I want this week to feel like?</li>
+</ul>
+<blockquote>Investing an hour in yourself on Sunday pays you back all week.</blockquote>`
+  },
+  {
+    slug: "investing-in-yourself-for-free",
+    title: "Investing in Yourself Doesn't Have to Cost Money",
+    date: "2026-11-12", tag: "Mindset & Wellbeing", emoji: "✨", read: 4,
+    excerpt: "Some of the biggest upgrades are free: time, attention, and keeping promises to yourself.",
+    body: `
+<p>"Invest in yourself" often gets sold as expensive courses and products. But some of the most powerful investments cost nothing.</p>
+<h2>Free ways to invest in you</h2>
+<figure class="post-fig"><img src="/img/pins/pin-3-invest-in-yourself-free.png" alt="6 free ways to invest in yourself" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+<ul>
+<li>Go to bed 30 minutes earlier.</li>
+<li>Take a walk without your phone.</li>
+<li>Unfollow accounts that make you feel less-than.</li>
+<li>Read ten pages of a book a day.</li>
+<li>Say no to one thing that drains you.</li>
+<li>Keep one small promise to yourself every day.</li>
+</ul>
+<blockquote>Every promise you keep to yourself builds trust with yourself.</blockquote>`
+  },
+
+  {
+    slug: "what-a-boundary-actually-is",
+    title: "What a Boundary Actually Is (and Isn't)",
+    date: "2026-11-10", tag: "Mindset & Wellbeing", emoji: "🌿", read: 5,
+    excerpt: "A boundary isn't a wall or a punishment. It's information about what you will do to take care of yourself.",
+    body: `
+<p>Most of us learned that boundaries are about controlling other people: <em>"You can't talk to me that way."</em> But a boundary is really about what <strong>you</strong> will do.</p>
+<blockquote>A boundary is a promise you make to yourself, said out loud.</blockquote>
+<h2>Requests vs. boundaries</h2>
+<p>A request asks someone else to change. A boundary tells them what you'll do if things don't change. "Please stop calling after 9pm" is a request. "I'm not going to answer calls after 9pm" is a boundary.</p>
+<h2>Start small</h2>
+<p>Pick one low-stakes situation this week. Write down what you need, what you'll say, and what you'll do. Then notice how it feels — that's the muscle growing.</p>`
+  },
+  {
+    slug: "five-journal-prompts-for-overwhelm",
+    title: "5 Journal Prompts for When You Feel Overwhelmed",
+    date: "2026-11-04", tag: "Mindset & Wellbeing", emoji: "📓", read: 4,
+    excerpt: "When everything feels like too much, these five questions help you find the one thing that actually needs you.",
+    body: `
+<p>Overwhelm is usually a sign that too many things are asking for your attention at once. Writing helps you sort them.</p>
+<h2>The prompts</h2>
+<ol>
+<li>What is taking up the most space in my mind right now?</li>
+<li>Which of these is actually mine to carry?</li>
+<li>What would "good enough" look like today?</li>
+<li>Who could I ask for help — and what would I ask for?</li>
+<li>What is one kind thing I can do for my body in the next hour?</li>
+</ol>
+<p>Give yourself ten minutes. You don't need to answer all five — just start.</p>`
+  },
+  {
+    slug: "saying-no-without-guilt",
+    title: "How to Say No Without Drowning in Guilt",
+    date: "2026-10-21", tag: "Mindset & Wellbeing", emoji: "☀️", read: 6,
+    excerpt: "Guilt after saying no doesn't mean you did something wrong. Often it means you did something new.",
+    body: `
+<p>If you're used to saying yes to everything, saying no will feel uncomfortable at first. That discomfort is not a verdict — it's a sign of change.</p>
+<blockquote>Guilt is often just the feeling of breaking an old rule.</blockquote>
+<h2>A simple script</h2>
+<p><em>"Thank you for thinking of me. I can't take that on right now."</em> No long explanation required. The more you justify, the more room you leave for negotiation.</p>
+<h2>After you say it</h2>
+<p>Journal for five minutes: What did I protect by saying no? That answer is your reason — and it's enough.</p>`
+  },
+];
+/* ============================ END EDIT ============================ */
+
+const $ = s => document.querySelector(s);
+const money = n => "$" + (Number.isInteger(n) ? n : n.toFixed(2));
+const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{month:"long",day:"numeric",year:"numeric"});
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3200)}
+
+function art(p){
+  if(p.type==="app") return `<div class="art app">${p.badge?`<span class="badge">${p.badge}</span>`:""}
+    <div class="phone"><div class="screen"><b>Today's check-in</b><div class="chip">Energy: ●●●○○</div><div class="chip w">Need: quiet evening</div><b>Script</b><div class="chip">"I can't make it tonight, but I'd love to see you Saturday."</div><div class="chip w">Logged ✓</div></div></div></div>`;
+  return `<div class="art journal">${p.badge?`<span class="badge">${p.badge}</span>`:""}<img src="/journal-cover.jpg" alt="30-Day Healing Journey journal cover" style="position:absolute;top:8%;left:50%;transform:translateX(-50%);height:84%;width:auto;border-radius:4px;box-shadow:10px 12px 0 -2px color-mix(in srgb,var(--ink) 12%,transparent)"></div>`;
+}
+
+function productCard(p){
+  const v = p.variants ? `<select id="v-${p.id}" onchange="updPrice('${p.id}')" style="width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;margin-bottom:16px">${p.variants.map((x,i)=>`<option value="${i}">${x.label} — ${money(x.price)}</option>`).join("")}</select>`:"";
+  return `<div class="card">${art(p)}<div class="product-body">
+    <h3>${p.name}</h3>
+    <div class="price" id="pr-${p.id}">${money(p.price)} <small>${p.unit||""}</small>${p.compareAt?` <small><s>${money(p.compareAt)}</s></small>`:""}</div>
+    <p class="muted">${p.blurb}</p>
+    <ul class="checks">${p.features.map(f=>`<li>${f}</li>`).join("")}</ul>
+    ${v}
+    <button class="btn" style="width:100%" onclick="buy('${p.id}')">${p.id==="app"?"Buy the app":"Buy now"}</button>
+  </div></div>`;
+}
+function updPrice(id){const p=PRODUCTS.find(x=>x.id===id);const x=p.variants[$("#v-"+id).value];$("#pr-"+id).innerHTML=`${money(x.price)} <small>${x.unit||""}</small>`}
+function buy(id){
+  const p=PRODUCTS.find(x=>x.id===id);
+  if(p.checkoutUrl){location.href=p.checkoutUrl;return}
+  toast(`${p.name} is coming back very soon! Follow @livingwellmac on Instagram for updates.`);
+}
+
+function productImg(p){
+  return p.image
+    ? `<div class="art" style="background:var(--warm-soft)">${p.badge?`<span class="badge">${p.badge}</span>`:""}<img src="${p.image}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover"></div>`
+    : art(p);
+}
+function externalCard(x){
+  return `<div class="card shop-card"><a href="${x.url}" target="_blank" rel="noopener" class="shop-img"><div class="art closet-art"><span class="badge">${x.badge}</span><div class="closet-ico">${x.emoji}</div><div class="closet-lbl">${x.label}</div></div></a>
+    <div class="product-body">
+      <div class="meta">${x.category}</div>
+      <h3><a href="${x.url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x.name}</a></h3>
+      <p class="muted" style="font-size:.93rem">${x.blurb}</p>
+      <a href="${x.url}" target="_blank" rel="noopener" class="btn" style="text-align:center">${x.button} ↗</a>
+    </div></div>`;
+}
+
+function shopCard(p){
+  const link = `/shop/${p.id}/`;
+  return `<div class="card shop-card"><a href="${link}" class="shop-img">${productImg(p)}</a>
+    <div class="product-body">
+      <div class="meta">${p.category||""}</div>
+      <h3><a href="${link}" style="color:inherit;text-decoration:none">${p.name}</a></h3>
+      <div class="price" style="font-size:1.35rem">${money(p.price)} <small>${p.unit||""}</small>${p.compareAt?` <small><s>${money(p.compareAt)}</s></small>`:""}</div>
+      <p class="muted" style="font-size:.93rem">${p.blurb}</p>
+      <div class="row2"><a href="${link}" class="btn ghost">Details</a><button class="btn" onclick="buy('${p.id}')">Buy</button></div>
+    </div></div>`;
+}
+
+function pinUrl(p){
+  const img = SITE.url + (p.image || "/img/cozy-chair.jpg");
+  return "https://www.pinterest.com/pin/create/button/?url=" + encodeURIComponent(SITE.url + "/blog/" + p.slug + "/")
+    + "&media=" + encodeURIComponent(img) + "&description=" + encodeURIComponent(p.title + " | LivingWellMeg");
+}
+const PIN_ICON = `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-3px;margin-right:6px"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.78-.17-1.98.03-2.83l1.18-5s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.15-1.88 3.15-4.59 0-2.4-1.72-4.08-4.19-4.08-2.85 0-4.53 2.14-4.53 4.36 0 .86.33 1.79.75 2.29.08.1.09.19.07.29l-.28 1.13c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.16 2.47 6.16 5.77 0 3.45-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.29-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.62A10 10 0 1 0 12 2z"/></svg>`;
+
+function related(p){
+  const same=POSTS.filter(x=>x.slug!==p.slug&&x.tag===p.tag), other=POSTS.filter(x=>x.slug!==p.slug&&x.tag!==p.tag);
+  const list=[...same,...other].slice(0,3);
+  return `<section class="band"><div class="wrap"><div class="eyebrow">Keep reading</div><h2 style="margin-bottom:28px">You might also like</h2><div class="grid-3">${list.map(postCard).join("")}</div></div></section>`;
+}
+
+function postCard(p){
+  return `<a class="card post-card" href="/blog/${p.slug}/">
+    <div class="post-thumb" style="background:${topicOf(p.tag).color}">${p.image?`<img src="${p.image}" alt="" style="width:100%;height:100%;object-fit:cover">`:p.emoji}</div>
+    <div class="body"><div class="meta">${p.tag} · ${p.read} min read</div><h3>${p.title}</h3><p class="muted" style="margin:0">${p.excerpt}</p></div></a>`;
+}
+
+async function subscribe(e){
+  e.preventDefault();
+  const f=e.target, btn=f.querySelector("button");
+  btn.disabled=true; btn.textContent="Sending…";
+  try{
+    // simple form post to Kit (works without needing to read Kit's response)
+    await fetch(f.action,{method:"POST",mode:"no-cors",body:new URLSearchParams(new FormData(f))});
+  }catch(err){ f.submit(); return false; }   // network trouble: fall back to Kit's own page
+  const dark=!!f.closest(".newsletter");
+  f.outerHTML=`<div class="sub-done${dark?" dark":""}">
+    <p style="margin:0 0 12px"><b>You're in! 🤍</b> Here's your free guide:</p>
+    <a class="btn" href="/free/3-day-boundaries-reset.pdf" target="_blank" rel="noopener" download>Download the 3-Day Boundaries Reset</a>
+    <p style="margin:12px 0 0;font-size:.85rem;opacity:.75">Check your inbox to confirm your email so you don't miss the Sunday upgrade.</p>
+  </div>`;
+  return false;
+}
+
+function signupForm(btn){
+  return `<form action="${SITE.newsletterAction}" method="post" onsubmit="return subscribe(event)">
+      <input type="email" name="email_address" required placeholder="you@email.com" aria-label="Email">
+      <button class="btn" type="submit">${btn||"Send me the guide"}</button>
+    </form>`;
+}
+function newsletter(){
+  return `<section><div class="wrap"><div class="newsletter nl-free">
+    <img src="/img/free-guide.jpg" alt="3-Day Boundaries Reset free guide cover" class="nl-cover">
+    <div><div class="eyebrow" style="color:#bbb">Free guide</div><h2 style="color:inherit">The 3-Day Boundaries Reset</h2><p style="opacity:.85">Say it once. Mean it. Protect your peace. Get the free printable guide, plus one small upgrade for your life every Sunday.</p>
+    ${signupForm()}
+    <p style="opacity:.6;font-size:.8rem;margin:10px 0 0">No spam, ever. Unsubscribe anytime.</p></div>
+  </div></div></section>`;
+}
+
+const backToShop=()=>`<a href="/shop" class="back">← Back to shop</a>`;
+
+const pages = {
+  home(){
+    return `
+    <section class="hero"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Food · Fitness · Home · Fashion · Wellbeing</div>
+        <h1>Upgrade your everyday.</h1>
+        <p class="lead">${SITE.tagline} Simple, honest ways to level up how you eat, move, live, dress and think.</p>
+        <div class="cta-row"><a href="/blog" class="btn">Read the blog</a><a href="/shop" class="btn ghost">Shop</a></div>
+      </div>
+      <div class="hero-photo"><img src="/img/cozy-chair.jpg" alt="Relaxing in a cozy white chair at home" loading="eager"></div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="eyebrow">Explore</div><h2>Five ways to level up</h2>
+      <p class="muted" style="max-width:560px;margin-bottom:32px">Pick the area that needs a little love right now. Small upgrades add up.</p>
+      <div class="grid-5">${TOPICS.map(t=>`<a href="/blog?tag=${encodeURIComponent(t.name)}" class="card explore"><div class="ex-ico" style="background:${t.color}">${t.emoji}</div><h3>${t.name}</h3><p class="muted">${t.blurb}</p><span>Read posts →</span></a>`).join("")}</div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:32px">
+        <div><div class="eyebrow">From the blog</div><h2 style="margin:0">Latest posts</h2></div>
+        <a href="/blog">All posts →</a></div>
+      <div class="grid-3">${POSTS.slice(0,6).map(postCard).join("")}</div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="eyebrow">Tools for your mindset</div><h2>Healing & boundaries</h2>
+      <p class="muted" style="max-width:560px;margin-bottom:36px">The inner work behind every upgrade. A guided journal and an app for healthier relationships.</p>
+      <div class="grid-2">${productCard(PRODUCTS[0])}${productCard(PRODUCTS[1])}</div>
+      <p style="margin-top:24px"><a href="/shop">Visit the full shop →</a></p>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="eyebrow">Words to live by</div><h2 style="margin-bottom:32px">Reminders for the journey</h2>
+      <div class="grid-3">
+      ${[["When someone shows you who they are, believe them.","Maya Angelou"],["You will never be 100 percent ready to change. Don't wait for the perfect time. It will never come. Start today.",""],["We must be willing to let go of the life we have planned, so as to have the life that is waiting for us.","Joseph Campbell"]]
+        .map(([q,n])=>`<div class="card quote-card"><div class="qmark">“</div><p class="quote">${q}</p>${n?`<p class="muted" style="margin:0">— ${n}</p>`:""}</div>`).join("")}
+      </div>
+    </div></section>
+    <section class="band"><div class="wrap ig-row">
+      <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" class="ig-photo"><img src="/img/selfie.jpg" alt="Selfie, follow on Instagram" loading="lazy"></a>
+      <div><div class="eyebrow">Let's connect</div><h2>Follow along</h2>
+        <p class="muted" style="max-width:460px">The real-time, unfiltered stuff: daily life, mindset, outfits, what I'm eating and how I'm moving. Come say hi.</p>
+        <div class="cta-row" style="margin-top:8px"><a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" class="btn">Instagram @livingwellmac</a><a href="https://www.pinterest.com/macpinterest0224/" target="_blank" rel="noopener" class="btn ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-3px;margin-right:6px"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.78-.17-1.98.03-2.83l1.18-5s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.15-1.88 3.15-4.59 0-2.4-1.72-4.08-4.19-4.08-2.85 0-4.53 2.14-4.53 4.36 0 .86.33 1.79.75 2.29.08.1.09.19.07.29l-.28 1.13c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.16 2.47 6.16 5.77 0 3.45-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.29-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.62A10 10 0 1 0 12 2z"/></svg>Follow on Pinterest</a></div></div>
+    </div></section>
+    ${newsletter()}`;
+  },
+
+  blog(tag){
+    const tags=["All",...TOPICS.map(t=>t.name)];
+    const cur=tag||"All";
+    const list=POSTS.filter(p=>cur==="All"||p.tag===cur);
+    return `<section><div class="wrap">
+      <div class="eyebrow">The blog</div><h1>Upgrade your everyday</h1>
+      <p class="muted" style="max-width:560px;margin-bottom:28px">Food, fitness, home, fashion, mindset and wellbeing. Real life, unfiltered.</p>
+      <div class="tags">${tags.map(t=>`<button class="tag ${t===cur?"on":""}" onclick="nav('/blog${t==="All"?"":"?tag="+encodeURIComponent(t)}')">${t}</button>`).join("")}</div>
+      <div class="grid-3">${list.length?list.map(postCard).join(""):`<p class="muted">New ${cur} posts are coming soon.</p>`}</div>
+    </div></section>${newsletter()}`;
+  },
+
+  post(slug){
+    const p=POSTS.find(x=>x.slug===slug);
+    if(!p) return pages.notfound();
+    return `<section><div class="wrap"><article class="post">
+      <a href="/blog" class="back">← Back to blog</a>
+      <div class="meta">${p.tag} · ${fmtDate(p.date)} · ${p.read} min read</div>
+      <h1>${p.title}</h1>
+      <a class="pin-btn" href="${pinUrl(p)}" target="_blank" rel="noopener">${PIN_ICON}Save to Pinterest</a>
+      <div class="content">${p.body}</div>
+      <div style="margin-top:32px;display:flex;align-items:center;gap:14px;flex-wrap:wrap"><span class="muted" style="font-size:.92rem">Found this helpful? Save it for later:</span><a class="pin-btn" href="${pinUrl(p)}" target="_blank" rel="noopener">${PIN_ICON}Save to Pinterest</a></div>
+      ${p.tag==="Mindset & Wellbeing"
+        ?`<div class="card" style="padding:28px;margin-top:48px;display:flex;gap:20px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:220px"><h3 style="margin-bottom:4px">Go deeper</h3><p class="muted" style="margin:0">The 30-Day Healing Journey journal has guided prompts like these.</p></div><a href="/shop/journal/" class="btn">See the journal</a></div>`
+        :`<div class="card" style="padding:28px;margin-top:48px;display:flex;gap:20px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:220px"><h3 style="margin-bottom:4px">More ${p.tag} upgrades</h3><p class="muted" style="margin:0">Keep going, one small step at a time.</p></div><div class="cta-row" style="margin:0">${p.tag==="Fashion"?`<a href="${EXTERNAL_SHOPS[0].url}" target="_blank" rel="noopener" class="btn">Shop my closet ↗</a>`:""}${(p.amazon||amazonFor(p.tag))?`<a href="${(p.amazon||amazonFor(p.tag)).url}" target="_blank" rel="noopener sponsored" class="btn">Shop my ${(p.amazon||amazonFor(p.tag)).name} ↗</a>`:""}<a href="/blog?tag=${encodeURIComponent(p.tag)}" class="btn${(p.tag==="Fashion"||(p.amazon||amazonFor(p.tag)))?" ghost":""}">More ${p.tag} posts</a></div></div>${(p.amazon||amazonFor(p.tag))?`<p class="muted" style="font-size:.82rem;margin-top:12px">As an Amazon Associate I earn from qualifying purchases.</p>`:""}`}
+    </article></div></section>
+    ${related(p)}${newsletter()}`;
+  },
+
+  shop(cat){
+    const live=PRODUCTS.filter(p=>p.checkoutUrl);
+    const cats=["All",...new Set([...live,...EXTERNAL_SHOPS.filter(x=>!x.hidden)].map(p=>p.category).filter(Boolean))];
+    const cur=cats.includes(cat)?cat:"All";
+    const list=live.filter(p=>cur==="All"||p.category===cur);
+    const ext=EXTERNAL_SHOPS.filter(x=>!x.hidden&&(cur==="All"||x.category===cur));
+    return `<section><div class="wrap">
+      <div class="eyebrow">Shop</div><h1>The ${SITE.brand} Shop</h1>
+      <p class="muted" style="max-width:560px;margin-bottom:28px">Tools and favorites to help you upgrade your everyday. Made with love.</p>
+      <div class="tags">${cats.map(c=>`<button class="tag ${c===cur?"on":""}" onclick="nav('/shop${c==="All"?"":"?cat="+encodeURIComponent(c)}')">${c}</button>`).join("")}</div>
+      <div class="grid-3">${list.map(shopCard).join("")}${ext.map(externalCard).join("")}
+        <div class="card coming"><div style="font-size:2rem">✨</div><h3>More coming soon</h3><p class="muted">Food, fitness, home and fashion favorites are on the way.</p><a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener">Follow @livingwellmac for drops →</a></div>
+      </div>
+    <p class="muted" style="font-size:.85rem;margin-top:24px">As an Amazon Associate I earn from qualifying purchases. Some links on this site are affiliate links, which means I may earn a small commission at no extra cost to you.</p>
+    </div></section>
+    <section class="band"><div class="wrap faq" style="max-width:760px">
+      <h2>Questions</h2>
+      <details><summary>How do digital downloads work?</summary><p>Right after you pay, you're taken to a page where you can download your file. Print it at home or use it on a tablet.</p></details>
+      <details><summary>Is the app a subscription?</summary><p>No. The Boundary App is a one-time $4.99 purchase. Pay once and it's yours to keep.</p></details>
+      <details><summary>How do I install the app?</summary><p>After you buy, open the app link on your phone and tap Share → Add to Home Screen. It works on iPhone, Android and computers.</p></details>
+      <details><summary>Is checkout secure?</summary><p>Yes. All payments are handled by Stripe, a secure payment company. We never see your card details.</p></details>
+    </div></section>`;
+  },
+
+  product(id){
+    const p=PRODUCTS.find(x=>x.id===id&&x.checkoutUrl);
+    if(!p) return pages.notfound();
+    if(p.page&&pages[p.page]) return pages[p.page]();
+    return `<section class="hero"><div class="wrap">${backToShop()}<div class="hero-grid">
+      <div class="card">${productImg(p)}</div>
+      <div><div class="eyebrow">${p.category||"Shop"}</div><h1>${p.name}</h1>
+        <p class="lead">${p.blurb}</p>
+        <div class="price">${money(p.price)} <small>${p.unit||""}</small></div>
+        <ul class="checks">${p.features.map(f=>`<li>${f}</li>`).join("")}</ul>
+        <button class="btn" onclick="buy('${p.id}')">Buy now</button></div>
+    </div></div></section>`;
+  },
+
+  journal(){
+    const p=PRODUCTS[0];
+    return `<section class="hero"><div class="wrap">${backToShop()}</div><div class="wrap hero-grid">
+      <div class="card">${art(p)}</div>
+      <div><div class="eyebrow">The Journal</div><h1>${p.name}</h1>
+        <p class="lead">${p.blurb}</p>
+        <div class="price">${money(p.price)} <small>${p.unit}</small></div>
+        <div class="cta-row" style="margin-top:0"><button class="btn" onclick="buy('journal')">Buy the journal</button></div></div>
+    </div></section>
+    <section class="band"><div class="wrap">
+      <h2>Your 30-day path</h2>
+      <div class="grid-2 steps" style="margin-top:28px">
+        <div class="card step"><h3>Week 1: Coming Home to Yourself</h3><p class="muted" style="margin:0">Feel safe in your body, build your calm-down toolkit, and find your support.</p></div>
+        <div class="card step"><h3>Week 2: Telling the Truth</h3><p class="muted" style="margin:0">Gently name what happened, without minimizing it or blaming yourself.</p></div>
+        <div class="card step"><h3>Week 3: Reclaiming Your Voice</h3><p class="muted" style="margin:0">Rebuild your boundaries, your non-negotiables, and trust in yourself.</p></div>
+        <div class="card step"><h3>Week 4: Choosing Yourself</h3><p class="muted" style="margin:0">Rediscover joy and your strength, then write to your future self.</p></div>
+      </div></div></section>${newsletter()}`;
+  },
+
+  app(){
+    const p=PRODUCTS[1];
+    return `<section class="hero"><div class="wrap">${backToShop()}</div><div class="wrap hero-grid">
+      <div><div class="eyebrow">The Boundary App</div><h1>Healthier relationships, in your pocket.</h1>
+        <p class="lead">${p.blurb}</p>
+        <div class="cta-row"><button class="btn" onclick="buy('app')">Buy the app, $4.99</button><a class="btn ghost" href="/app/">Open the app</a></div>
+        <p class="muted" style="margin-top:14px;font-size:.9rem">Works on iPhone, Android & computer. <a href="#install">How to install it →</a></p></div>
+      <div class="card">${art(p)}</div>
+    </div></section>
+    <section id="install"><div class="wrap">
+      <div class="eyebrow">Install</div><h2>Put it on your home screen</h2>
+      <p class="muted" style="max-width:600px;margin-bottom:28px">No app store needed. Once installed, it opens full screen with its own icon, just like any other app, and works even without internet.</p>
+      <div class="grid-3">
+        <div class="card step" style="padding:26px"><h3>iPhone & iPad</h3><ol class="install-steps"><li>Open <b>livingwellmeg.com/app</b> in <b>Safari</b></li><li>Tap the <b>Share</b> button (square with an arrow ↑)</li><li>Scroll down and tap <b>Add to Home Screen</b></li><li>Tap <b>Add</b></li></ol></div>
+        <div class="card step" style="padding:26px"><h3>Android</h3><ol class="install-steps"><li>Open <b>livingwellmeg.com/app</b> in <b>Chrome</b></li><li>Tap the <b>⋮</b> menu (top right)</li><li>Tap <b>Install app</b> or <b>Add to Home screen</b></li><li>Tap <b>Install</b></li></ol></div>
+        <div class="card step" style="padding:26px"><h3>Computer</h3><ol class="install-steps"><li>Open <b>livingwellmeg.com/app</b> in <b>Chrome</b> or <b>Edge</b></li><li>Click the <b>install icon</b> at the right of the address bar</li><li>Click <b>Install</b></li></ol></div>
+      </div>
+      <p class="muted" style="font-size:.9rem;margin-top:20px">Your check-ins and scripts are saved privately on your device. If you use the app on a new phone, enter your unlock code from the app's Support tab.</p>
+    </div></section>
+    <section class="band"><div class="wrap">
+      <h2>What's inside</h2>
+      <div class="grid-3" style="margin-top:28px">
+        ${[["💬","Script builder","Pick who it's with and what it's about, and get kind, clear words for the conversation you're dreading."],["🌤️","Daily check-in","Notice how your relationships feel and what you need more of."],["🩺","Relationship check-up","Ten private questions on how healthy a relationship feels, with support if something isn't right."],["📈","Progress log","Track the boundaries you set and hold, and watch your confidence grow."],["📚","Learn","Short guides on healthy vs. unhealthy signs, handling pushback, and repair."],["🔒","Private & safe","No account, nothing uploaded, with a Quick Exit button and hotline numbers built in."]]
+          .map(([e,t,d])=>`<div class="card step" style="padding:26px"><div style="font-size:1.8rem;margin-bottom:10px">${e}</div><h3>${t}</h3><p class="muted" style="margin:0">${d}</p></div>`).join("")}
+      </div></div></section>
+    <section><div class="wrap" style="max-width:520px"><div class="card product-body" style="text-align:center"><h3>Boundary App</h3><div class="price">${money(p.price)} <small>one-time</small></div><p class="muted">No subscription. Pay once, yours to keep.</p><button class="btn" style="width:100%" onclick="buy('app')">Buy the app</button></div></div></section>`;
+  },
+
+  about(){
+    const ig=`<a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener">@livingwellmac</a>`;
+    return `<section><div class="wrap" style="max-width:760px">
+      <div class="about-top">
+        <img src="/img/cozy-chair-portrait.jpg" alt="Relaxing in a cozy white chair at home">
+        <div><div class="eyebrow">About</div>
+        <h1>Real life, unfiltered growth & mindset 🤍</h1>
+        <p class="lead muted" style="font-size:1.2rem;margin:0">Proof that investing in yourself changes everything.</p></div>
+      </div>
+      <h2 style="margin-top:1.4em">Hi, welcome in 🤍</h2>
+      <p>I'm in my late 30s, single, never married, and no kids. But I'm an aunt to nine amazing nieces and nephews, and my pug is my baby.</p>
+      <p>Fashion has always been my passion. I went to school for fashion merchandising, and I've spent the last 13 years working in healthcare.</p>
+      <h2 style="margin-top:1.4em">Why I started</h2>
+      <p>Recently, I went through a major life event that broke my spirit and made me question who I was. It made me realize that the way I was living, in my relationships, in my work, and so much more, was continuing to break me.</p>
+      <p>I'm still navigating a battle that I can't share publicly. But this page is my journey to becoming whole, and I hope it inspires you to do the same.</p>
+      <blockquote style="margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--warm);font-family:'Space Grotesk',serif;font-size:1.3rem;color:var(--muted)">We live in a world that doesn't communicate, doesn't want to grow, and doesn't want to feel emotions. I want this to be a place that does.</blockquote>
+      <h2>What this space is</h2>
+      <p>This isn't a highlight reel. It's real life as it actually happens: food, fitness, home, fashion and mindset, the messy middle and the small upgrades that add up. I'm unapologetically messy, and I think that's the point. Growth doesn't look like a perfect morning routine. It looks like noticing what drains you, feeling what you feel, and choosing yourself again tomorrow.</p>
+      <div class="card" style="padding:28px;margin:32px 0">
+        <h3>What you'll find here</h3>
+        <ul class="checks" style="margin:0">
+          <li><b>The blog:</b> real-life upgrades for food, fitness, home, fashion, mindset and wellbeing</li>
+          <li><b>The journal:</b> guided prompts to get clear on what you need</li>
+          <li><b>The Boundary App:</b> words and support for the conversations that matter</li>
+        </ul>
+      </div>
+      <div class="card" style="padding:24px;margin:0 0 28px;background:var(--warm-soft);border:0">
+        <h3>If you're going through something hard</h3>
+        <p style="margin:0 0 6px">You don't have to carry it alone. Free, confidential support is available 24/7 in the U.S.:</p>
+        <p style="margin:0 0 6px"><b>988 Suicide & Crisis Lifeline:</b> call or text <a href="tel:988">988</a><br><b>National Domestic Violence Hotline:</b> <a href="tel:18007997233">1-800-799-7233</a> or text START to <a href="sms:88788">88788</a></p>
+        <p class="muted" style="margin:0;font-size:.9rem">If you're in immediate danger, call 911.</p>
+      </div>
+      <p>Come hang out with me on Instagram at ${ig}. That's where the real-time, unfiltered stuff lives.</p>
+      <p>Saving ideas for later? Find recipes, workouts, outfits and more on <a href="https://www.pinterest.com/macpinterest0224/" target="_blank" rel="noopener">Pinterest</a>.</p>
+      <p>Questions, collabs, or just want to say hi? Email <a href="mailto:${SITE.contactEmail}">${SITE.contactEmail}</a>.</p>
+      <div class="cta-row"><a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" class="btn">Follow on Instagram</a><a href="/shop" class="btn ghost">Visit the shop</a></div>
+    </div></section>`;
+  },
+
+  "start-here"(){
+    const pick=s=>POSTS.find(p=>p.slug===s);
+    const best=["repeating-yourself-is-not-communication","cozy-glam-home-tour","clean-eating-without-the-overwhelm","sunday-reset-routine","20-minute-workout-low-energy-days","what-a-boundary-actually-is"].map(pick).filter(Boolean);
+    return `<section class="hero"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Start here</div><h1>Welcome in. 🤍</h1>
+        <p class="lead">I'm rebuilding my life after a hard season, and sharing the real, unfiltered version: food, fitness, home, fashion and the mindset work underneath it all.</p>
+        <p class="muted">This is a place to grow, feel your feelings, set better boundaries and choose yourself. Here's the best place to begin.</p>
+        <div class="cta-row"><a href="/free-guide/" class="btn">Get the free guide</a><a href="/about/" class="btn ghost">My story</a></div></div>
+      <div class="hero-photo"><img src="/img/cozy-chair.jpg" alt="Relaxing in a cozy white chair at home"></div>
+    </div></section>
+    <section class="band"><div class="wrap">
+      <div class="eyebrow">Step 1</div><h2>Start with the most-loved posts</h2>
+      <div class="grid-3" style="margin-top:24px">${best.map(postCard).join("")}</div>
+    </div></section>
+    <section><div class="wrap">
+      <div class="eyebrow">Step 2</div><h2>Go deeper</h2>
+      <div class="grid-3" style="margin-top:24px">
+        <a class="card explore" href="/free-guide/"><h3>Free: 3-Day Boundaries Reset</h3><p class="muted">Get clear on what you need and say it once, calmly.</p><span>Get the guide →</span></a>
+        <a class="card explore" href="/shop/journal/"><h3>30-Day Healing Journey</h3><p class="muted">A guided journal for coming home to yourself. $12.</p><span>See the journal →</span></a>
+        <a class="card explore" href="/shop/app/"><h3>The Boundary App</h3><p class="muted">Scripts and check-ins for healthier relationships. $4.99.</p><span>See the app →</span></a>
+      </div>
+    </div></section>
+    <section class="band"><div class="wrap">
+      <div class="eyebrow">Step 3</div><h2>Let's stay connected</h2>
+      <p class="muted" style="margin-bottom:20px">Real-time, unfiltered life on Instagram, and ideas to save on Pinterest.</p>
+      <div class="cta-row"><a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener" class="btn">Instagram @livingwellmac</a><a href="https://www.pinterest.com/macpinterest0224/" target="_blank" rel="noopener" class="btn ghost">Pinterest</a><a href="/shop/" class="btn ghost">Visit the shop</a></div>
+    </div></section>${newsletter()}`;
+  },
+
+  "free-guide"(){
+    return `<section class="hero"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Free guide</div><h1>The 3-Day Boundaries Reset</h1>
+        <p class="lead">Say it once. Mean it. Protect your peace.</p>
+        <ul class="checks"><li><b>Day 1 · Notice:</b> listen to your gut and name what's draining you</li><li><b>Day 2 · Name it:</b> turn one need into a clear, kind boundary</li><li><b>Day 3 · Hold it:</b> repeat it calmly once, then decide</li><li>7 printable pages, ready in minutes</li></ul>
+        <div class="free-form">${signupForm("Send me the free guide")}</div>
+        <p class="muted" style="font-size:.85rem;margin-top:10px">Enter your email and the guide comes straight to your inbox, plus my Sunday upgrade emails. Unsubscribe anytime.</p></div>
+      <div><img src="/img/free-guide.jpg" alt="3-Day Boundaries Reset cover" style="width:100%;max-width:420px;margin:0 auto;display:block;box-shadow:18px 20px 0 -4px rgba(0,0,0,.12)"></div>
+    </div></section>`;
+  },
+
+  privacy(){
+    return `<section><div class="wrap" style="max-width:760px">
+      <div class="eyebrow">Legal</div><h1>Privacy Policy</h1>
+      <p class="muted">Last updated: November 28, 2026</p>
+      <p>${SITE.brand} ("we," "us") respects your privacy. This policy explains what information is collected when you visit <b>livingwellmeg.com</b>, use the Boundary App, or buy from our shop, and how it's used.</p>
+      <h2>Information we collect</h2>
+      <ul class="checks">
+        <li><b>Email address,</b> if you sign up for our newsletter. It's stored with our email provider, Kit, and used only to send you our newsletter. You can unsubscribe anytime using the link in any email.</li>
+        <li><b>Purchase details,</b> when you buy the journal or the app. Payments are processed by Stripe. We receive your name, email and order details, but <b>never your full card number</b>.</li>
+        <li><b>Basic technical data,</b> such as your IP address and browser type, which our hosting provider (Netlify) and font provider (Google Fonts) may log automatically when pages load.</li>
+      </ul>
+      <h2>The Boundary App</h2>
+      <p>Everything you write in the Boundary App (check-ins, scripts, notes and quiz answers) is stored <b>only on your own device</b>. It is never uploaded to us or anyone else. You can download or delete it anytime from the app's Support tab. Deleting the app or clearing your browser data also removes it.</p>
+      <h2>Cookies & tracking</h2>
+      <p>We don't use advertising cookies or sell your data. The app saves your entries and unlock status in your browser's local storage so it works on your device.</p>
+      <h2>Affiliate links & other sites</h2>
+      <p>Some links go to other sites, like Amazon, Poshmark, Instagram and Pinterest. As an Amazon Associate we earn from qualifying purchases. Those sites have their own privacy policies, and their tracking applies once you visit them.</p>
+      <h2>Sharing your information</h2>
+      <p>We only share information with the services needed to run this site (Stripe for payments, Kit for email, Netlify for hosting). We never sell or rent your personal information.</p>
+      <h2>Children</h2>
+      <p>This site and app are not intended for children under 13, and we don't knowingly collect their information.</p>
+      <h2>Your choices</h2>
+      <p>You can unsubscribe from emails anytime, delete your app data from the app's Support tab, and contact us to ask about or delete any information we hold about you.</p>
+      <h2>Contact</h2>
+      <p>Questions about this policy? Email <a href="mailto:${SITE.contactEmail}">${SITE.contactEmail}</a> or message <a href="https://www.instagram.com/livingwellmac/" target="_blank" rel="noopener">@livingwellmac</a> on Instagram.</p>
+    </div></section>`;
+  },
+
+  notfound(){return `<section><div class="wrap"><h1>Page not found</h1><p><a href="/">Go home</a></p></div></section>`}
+};
+
+function setMeta(title,desc,image,path){
+  const full=title?`${title} | ${SITE.brand}`:`${SITE.brand}: Food, Fitness, Home, Fashion & Wellbeing`;
+  const d=desc||"Real life, unfiltered growth. Upgrade your food, fitness, home, style and mindset, one small step at a time.";
+  const img=SITE.url+(image||"/img/cozy-chair.jpg");
+  const url=SITE.url+path;
+  document.title=full;
+  const set=(sel,attr,val)=>{const el=document.querySelector(sel);if(el)el.setAttribute(attr,val)};
+  set('meta[name="description"]',"content",d);
+  set('meta[property="og:title"]',"content",full);
+  set('meta[property="og:description"]',"content",d);
+  set('meta[property="og:image"]',"content",img);
+  set('meta[property="og:url"]',"content",url);
+  set('link[rel="canonical"]',"href",url);
+}
+
+function route(){
+  // old #/ links still work: turn them into real addresses
+  if(location.hash.startsWith("#/")) history.replaceState(null,"",location.hash.slice(1));
+  const parts=location.pathname.replace(/index\.html$/,"").split("/").filter(Boolean);
+  const q=new URLSearchParams(location.search);
+  let html,key=parts[0]||"home",meta=[null,null,null];
+  if(key==="blog"&&parts[1]){
+    html=pages.post(parts[1]);const p=POSTS.find(x=>x.slug===parts[1]);
+    if(p) meta=[p.title,p.excerpt,p.image||null];
+  }
+  else if(key==="blog"){html=pages.blog(q.get("tag"));meta=["Blog","Food, fitness, home, fashion, mindset and wellbeing. Real life, unfiltered.",null]}
+  else if(key==="shop"&&parts[1]){
+    html=pages.product(parts[1]);const p=PRODUCTS.find(x=>x.id===parts[1]);
+    if(p) meta=[p.name,p.blurb,p.id==="journal"?"/journal-cover.jpg":null];
+  }
+  else if(key==="shop"){html=pages.shop(q.get("cat"));meta=["Shop","Tools and favorites to help you upgrade your everyday: the 30-Day Healing Journey journal and the Boundary App.",null]}
+  else {
+    html=(pages[key]||pages.notfound)();
+    if(key==="start-here") meta=["Start Here","New here? Start with the most-loved posts, the free 3-Day Boundaries Reset guide, and the story behind LivingWellMeg.",null];
+    if(key==="free-guide") meta=["Free 3-Day Boundaries Reset","Say it once. Mean it. Protect your peace. Get the free printable 3-Day Boundaries Reset guide.","/img/free-guide.jpg"];
+    if(key==="privacy") meta=["Privacy Policy","How LivingWellMeg handles your information on the website, in the shop and in the Boundary App.",null];
+    if(key==="about") meta=["About","Real life, unfiltered growth and mindset. My journey to becoming whole, and inspiring you to do the same.",null];
+    if(key==="journal") meta=[PRODUCTS[0].name,PRODUCTS[0].blurb,"/journal-cover.jpg"];
+    if(key==="app") meta=["Boundary App",PRODUCTS[1].blurb,null];
+  }
+  setMeta(meta[0],meta[1],meta[2],location.pathname);
+  $("#app").innerHTML=html;
+  document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("active",a.dataset.r===key&&key!=="shop"));
+  document.querySelector(".links").classList.remove("open");
+}
+function nav(path){history.pushState(null,"",path);route();window.scrollTo(0,0)}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a");if(!a)return;
+  const h=a.getAttribute("href");
+  if(!h||!h.startsWith("/")||h.startsWith("//")||a.target||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  if(h.startsWith("/app")||h.startsWith("/download"))return;
+  e.preventDefault();nav(h);
+});
+$("#brandName").textContent=SITE.brand;
+document.querySelectorAll(".brand").forEach(e=>e.textContent=SITE.brand);
+$("#yr").textContent=new Date().getFullYear();
+$("#contactLink").href="mailto:"+SITE.contactEmail;
+addEventListener("popstate",route);route();
+</script>
+
+
+</body></html>

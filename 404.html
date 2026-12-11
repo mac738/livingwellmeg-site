@@ -341,6 +341,12 @@ const EXTERNAL_SHOPS = [
     url: "https://amzn.to/4f5OHCN", button: "Shop holiday gifts", badge: "Holiday", label: "Gift guide",
   },
   {
+    id: "amazon-holiday-party", category: "Amazon Favorites", emoji: "✨",
+    name: "Holiday Party Outfits",
+    blurb: "Velvet, satin, sequins and a little black dress. Easy, festive looks for every holiday party this season.",
+    url: "https://amzn.to/4AFOXky", button: "Shop party outfits", badge: "Amazon", label: "Party outfits",
+  },
+  {
     id: "amazon-faith-journaling", category: "Amazon Favorites", emoji: "🙏",
     name: "Faith & Journaling",
     blurb: "Devotionals, journals and the little things that make my morning quiet time with God feel special.",
@@ -355,6 +361,39 @@ const AMAZON_LISTS = {
 const amazonFor = tag => AMAZON_LISTS[tag] || (["Food","Fitness","Home & Organization"].includes(tag) ? {url:AMAZON_URL, name:"Amazon favorites"} : null);
 
 const POSTS = [
+  {
+    slug: "holiday-party-outfits",
+    title: "Holiday Party Outfits: 5 Easy Looks for 2026",
+    date: "2026-12-11", tag: "Fashion", emoji: "✨", read: 4, image: "/img/pins/pin-holiday-party-outfits.png",
+    amazon: {url: "https://amzn.to/4AFOXky", name: "Holiday Party Outfits list"},
+    excerpt: "Five easy holiday party outfits: velvet, satin, sequins, a little black dress and a red knit dress. Festive, comfortable and easy to recreate.",
+    body: `
+<p>Holiday party season is here, and getting dressed shouldn't be stressful. These are five easy, festive looks you can wear to work parties, dinners, family gatherings and New Year's plans. Most of them start with pieces you might already own.</p>
+<figure class="post-fig"><img src="/img/pins/pin-holiday-party-outfits.png" alt="Holiday party outfits: velvet blazer, sequin top, satin midi skirt, little black dress, red knit dress" loading="lazy" style="max-width:420px"><figcaption>Save this to Pinterest 📌</figcaption></figure>
+<p>👉 <a href="https://amzn.to/4AFOXky" target="_blank" rel="noopener sponsored"><strong>Shop every look on my Holiday Party Outfits list on Amazon</strong></a></p>
+
+<h2>5 holiday party looks</h2>
+<h3>1. Velvet blazer + satin cami + black trousers</h3>
+<p>Polished but comfortable. Velvet instantly reads "holiday," and satin adds a soft shine. Great for work parties and dinners.</p>
+<h3>2. Sequin top + high-waist wide-leg pants</h3>
+<p>Let the top do the talking. Keep everything else simple and sleek, and add a small clutch.</p>
+<h3>3. Satin midi skirt + cozy fine-knit sweater</h3>
+<p>My favorite "dressy but cozy" combo. Tuck the sweater in, add a heel or a boot, and you're done.</p>
+<h3>4. Little black dress + statement earrings</h3>
+<p>The classic for a reason. Swap the jewelry, bag and shoes and you can wear it to three different parties.</p>
+<h3>5. Red knit dress + knee-high boots</h3>
+<p>Festive, warm and easy. Perfect for family gatherings, holiday markets and casual get-togethers.</p>
+
+<h2>Finishing touches</h2>
+<ul>
+<li><strong>One sparkle piece:</strong> earrings, a clutch or a sequin top. Just one keeps it chic.</li>
+<li><strong>Sheer black tights:</strong> make any dress or skirt winter-ready.</li>
+<li><strong>A faux-fur stole or wrap:</strong> instantly dressy, and warm.</li>
+<li><strong>Comfortable heels or boots:</strong> you'll want to stay all night.</li>
+</ul>
+<blockquote>Wear what makes you feel like yourself, just a little more sparkly.</blockquote>
+<p><em>As an Amazon Associate I earn from qualifying purchases.</em></p>`
+  },
   {
     slug: "morning-devotions-time-with-god",
     title: "My Morning Devotions: Coffee, My Bible and Time with God",

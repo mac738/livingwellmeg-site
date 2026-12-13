@@ -1086,7 +1086,7 @@ function newsletter(){
 const backToShop=()=>`<a href="/shop" class="back">← Back to shop</a>`;
 
 const PODCAST = {url:"https://open.spotify.com/show/033SXzVZ4mA2KOd74TQgWO", embed:"https://open.spotify.com/embed/show/033SXzVZ4mA2KOd74TQgWO?utm_source=generator&theme=0"};
-const podcastPlayer = (h=352) => `<iframe title="LivingWellMeg podcast on Spotify" src="${PODCAST.embed}" width="100%" height="${h}" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border:0;border-radius:0;display:block"></iframe>`;
+const podcastPlayer = (h=352) => `<iframe title="Safe to Bloom podcast on Spotify" src="${PODCAST.embed}" width="100%" height="${h}" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border:0;border-radius:0;display:block"></iframe>`;
 const pages = {
   home(){
     return `
@@ -1113,7 +1113,7 @@ const pages = {
     </div></section>
 
     <section class="band"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center">
-      <div><div class="eyebrow">🎙️ The podcast</div><h2>Listen in</h2>
+      <div><div class="eyebrow">🎙️ The podcast</div><h2>Safe to Bloom</h2>
         <p class="muted" style="max-width:460px">Real, unfiltered conversations about healing, boundaries, faith, and upgrading your everyday. Press play right here, or follow on Spotify so you never miss an episode.</p>
         <div class="cta-row"><a href="/podcast/" class="btn">All episodes</a><a href="${PODCAST.url}" target="_blank" rel="noopener" class="btn ghost">Follow on Spotify ↗</a></div></div>
       <div>${podcastPlayer(232)}</div>
@@ -1297,7 +1297,7 @@ const pages = {
 
   podcast(){
     return `<section class="hero"><div class="wrap" style="max-width:820px">
-      <div class="eyebrow">🎙️ The podcast</div><h1>Listen to the podcast</h1>
+      <div class="eyebrow">🎙️ The podcast</div><h1>Safe to Bloom</h1>
       <p class="lead">Real life, unfiltered. Honest conversations about healing, boundaries, faith, and the small upgrades that change everything: food, fitness, home, fashion and mindset.</p>
       <div class="cta-row"><a href="${PODCAST.url}" target="_blank" rel="noopener" class="btn">Follow on Spotify ↗</a><a href="/free-guide/" class="btn ghost">Get the free guide</a></div>
       <div style="margin-top:40px">${podcastPlayer(552)}</div>
@@ -1414,7 +1414,7 @@ function route(){
   else if(key==="shop"){html=pages.shop(q.get("cat"));meta=["Shop","Tools and favorites to help you upgrade your everyday: the 30-Day Healing Journey journal and the Boundary App.",null]}
   else {
     html=(pages[key]||pages.notfound)();
-    if(key==="podcast") meta=["Podcast","Listen to the LivingWellMeg podcast: real, unfiltered conversations about healing, boundaries, faith and upgrading your everyday.",null];
+    if(key==="podcast") meta=["Safe to Bloom Podcast","Listen to Safe to Bloom, the LivingWellMeg podcast: real, unfiltered conversations about healing, boundaries, faith and upgrading your everyday.",null];
     if(key==="start-here") meta=["Start Here","New here? Start with the most-loved posts, the free 3-Day Boundaries Reset guide, and the story behind LivingWellMeg.",null];
     if(key==="free-guide") meta=["Free 3-Day Boundaries Reset","Say it once. Mean it. Protect your peace. Get the free printable 3-Day Boundaries Reset guide.","/img/free-guide.jpg"];
     if(key==="privacy") meta=["Privacy Policy","How LivingWellMeg handles your information on the website, in the shop and in the Boundary App.",null];

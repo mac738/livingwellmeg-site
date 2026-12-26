@@ -270,8 +270,8 @@ h1{font-size:clamp(2.4rem,5.6vw,4.2rem);line-height:1.02}
     <div class="post-thumb" style="background:var(--accent-soft)">☀️</div>
     <div class="body"><div class="meta">Mindset &amp; Wellbeing · 6 min read</div><h3>How to Say No Without Drowning in Guilt</h3><p class="muted" style="margin:0">Guilt after saying no doesn't mean you did something wrong. Often it means you did something new.</p></div></a></div>
     </div></section><section><div class="wrap"><div class="newsletter nl-free">
-    <img src="/img/free-guide.jpg" alt="3-Day Boundaries Reset free guide cover" class="nl-cover">
-    <div><div class="eyebrow" style="color:#bbb">Free guide</div><h2 style="color:inherit">The 3-Day Boundaries Reset</h2><p style="opacity:.85">Say it once. Mean it. Protect your peace. Get the free printable guide, plus one small upgrade for your life every Sunday.</p>
+    <img src="/img/free-guide-30-day.jpg" alt="30-Day Boundaries Reset free guide cover" class="nl-cover">
+    <div><div class="eyebrow" style="color:#bbb">Free guide</div><h2 style="color:inherit">The 30-Day Boundaries Reset</h2><p style="opacity:.85">Say it once. Mean it. Protect your peace. Get the free printable guide, plus one small upgrade for your life every Sunday.</p>
     <form action="https://app.kit.com/forms/10255309/subscriptions" method="post" onsubmit="return subscribe(event)">
       <input type="email" name="email_address" required="" placeholder="you@email.com" aria-label="Email">
       <button class="btn" type="submit">Send me the guide</button>
@@ -577,7 +577,7 @@ const POSTS = [
 
 <h2>7. Protect your peace</h2>
 <p>Decide now what you won't carry into the new year. Maybe it's overcommitting, people-pleasing, or relationships that leave you feeling small. Write down one boundary you'll keep in 2027.</p>
-<p>If boundaries are hard for you (they were for me), my free <a href="/free-guide/">3-Day Boundaries Reset</a> walks you through it step by step.</p>
+<p>If boundaries are hard for you (they were for me), my free <a href="/free-guide/">30-Day Boundaries Reset</a> walks you through it step by step.</p>
 <blockquote>You don't need a new you. You need a little more space to be you.</blockquote>
 <p>Want to go deeper? My <a href="/shop/journal/">30-Day Healing Journey</a> journal is a great way to start the year with daily prompts and reflection.</p>`
   },
@@ -1183,7 +1183,7 @@ async function subscribe(e){
   const dark=!!f.closest(".newsletter");
   f.outerHTML=`<div class="sub-done${dark?" dark":""}">
     <p style="margin:0 0 12px"><b>You're in! 🤍</b> Here's your free guide:</p>
-    <a class="btn" href="/free/3-day-boundaries-reset.pdf" target="_blank" rel="noopener" download>Download the 3-Day Boundaries Reset</a>
+    <a class="btn" href="/free/30-day-boundaries-reset.pdf" target="_blank" rel="noopener" download>Download the 30-Day Boundaries Reset</a>
     <p style="margin:12px 0 0;font-size:.85rem;opacity:.75">Check your inbox to confirm your email so you don't miss the Sunday upgrade.</p>
   </div>`;
   return false;
@@ -1197,8 +1197,8 @@ function signupForm(btn){
 }
 function newsletter(){
   return `<section><div class="wrap"><div class="newsletter nl-free">
-    <img src="/img/free-guide.jpg" alt="3-Day Boundaries Reset free guide cover" class="nl-cover">
-    <div><div class="eyebrow" style="color:#bbb">Free guide</div><h2 style="color:inherit">The 3-Day Boundaries Reset</h2><p style="opacity:.85">Say it once. Mean it. Protect your peace. Get the free printable guide, plus one small upgrade for your life every Sunday.</p>
+    <img src="/img/free-guide-30-day.jpg" alt="30-Day Boundaries Reset free guide cover" class="nl-cover">
+    <div><div class="eyebrow" style="color:#bbb">Free guide</div><h2 style="color:inherit">The 30-Day Boundaries Reset</h2><p style="opacity:.85">Say it once. Mean it. Protect your peace. Get the free printable guide, plus one small upgrade for your life every Sunday.</p>
     ${signupForm()}
     <p style="opacity:.6;font-size:.8rem;margin:10px 0 0">No spam, ever. Unsubscribe anytime.</p></div>
   </div></div></section>`;
@@ -1425,7 +1425,7 @@ const pages = {
     <section><div class="wrap">
       <div class="eyebrow">Step 2</div><h2>Go deeper</h2>
       <div class="grid-3" style="margin-top:24px">
-        <a class="card explore" href="/free-guide/"><h3>Free: 3-Day Boundaries Reset</h3><p class="muted">Get clear on what you need and say it once, calmly.</p><span>Get the guide →</span></a>
+        <a class="card explore" href="/free-guide/"><h3>Free: 30-Day Boundaries Reset</h3><p class="muted">One small step a day to get clear on what you need and say it once, calmly.</p><span>Get the guide →</span></a>
         <a class="card explore" href="/shop/journal/"><h3>30-Day Healing Journey</h3><p class="muted">A guided journal for coming home to yourself. $12.</p><span>See the journal →</span></a>
         <a class="card explore" href="/shop/app/"><h3>The Boundary App</h3><p class="muted">Scripts and check-ins for healthier relationships. $4.99.</p><span>See the app →</span></a>
       </div>
@@ -1439,12 +1439,15 @@ const pages = {
 
   "free-guide"(){
     return `<section class="hero"><div class="wrap hero-grid">
-      <div><div class="eyebrow">Free guide</div><h1>The 3-Day Boundaries Reset</h1>
+      <div><div class="eyebrow">Free guide</div><h1>The 30-Day Boundaries Reset</h1>
         <p class="lead">Say it once. Mean it. Protect your peace.</p>
-        <ul class="checks"><li><b>Day 1 · Notice:</b> listen to your gut and name what's draining you</li><li><b>Day 2 · Name it:</b> turn one need into a clear, kind boundary</li><li><b>Day 3 · Hold it:</b> repeat it calmly once, then decide</li><li>7 printable pages, ready in minutes</li></ul>
+        <p>One small step a day to help you notice what drains you, find the words and hold your boundary.</p>
+        <ul class="checks"><li><b>Week 1 · Notice:</b> listen to your gut and name what's draining you</li><li><b>Week 2 · Name it:</b> turn one need into a clear, kind boundary</li><li><b>Week 3 · Hold it:</b> say it calmly, repeat it once, then decide</li><li><b>Week 4 · Keep it:</b> protect your time and let trust be earned</li><li><b>Days 29 and 30 · Take it with you:</b> update your non-negotiables and write to yourself</li></ul>
+        <p>14 printable pages, with scripts to borrow and a page for your non-negotiables. Most days take five to ten minutes.</p>
         <div class="free-form">${signupForm("Send me the free guide")}</div>
-        <p class="muted" style="font-size:.85rem;margin-top:10px">Enter your email and the guide comes straight to your inbox, plus my Sunday upgrade emails. Unsubscribe anytime.</p></div>
-      <div><img src="/img/free-guide.jpg" alt="3-Day Boundaries Reset cover" style="width:100%;max-width:420px;margin:0 auto;display:block;box-shadow:18px 20px 0 -4px rgba(0,0,0,.12)"></div>
+        <p class="muted" style="font-size:.85rem;margin-top:10px">Download it as soon as you sign up. You'll also get my Sunday upgrade emails. Unsubscribe anytime.</p>
+        <div class="card" style="padding:20px;margin:24px 0 0;background:var(--warm-soft);border:0"><p style="margin:0;font-size:.9rem">This guide is for everyday boundaries with people who are safe to be honest with. If you're worried someone may react with anger or harm, please reach out for support first: call the National Domestic Violence Hotline at <a href="tel:18007997233">1-800-799-7233</a> or text START to <a href="sms:88788">88788</a>. In immediate danger, call 911.</p></div></div>
+      <div><img src="/img/free-guide-30-day.jpg" alt="30-Day Boundaries Reset cover" style="width:100%;max-width:420px;margin:0 auto;display:block;box-shadow:18px 20px 0 -4px rgba(0,0,0,.12)"></div>
     </div></section>`;
   },
 
@@ -1513,8 +1516,8 @@ function route(){
   else if(key==="shop"){html=pages.shop(q.get("cat"));meta=["Shop","Tools and favorites to help you upgrade your everyday: the 30-Day Healing Journey journal and the Boundary App.",null]}
   else {
     html=(pages[key]||pages.notfound)();
-    if(key==="start-here") meta=["Start Here","New here? Start with the most-loved posts, the free 3-Day Boundaries Reset guide, and the story behind LivingWellMeg.",null];
-    if(key==="free-guide") meta=["Free 3-Day Boundaries Reset","Say it once. Mean it. Protect your peace. Get the free printable 3-Day Boundaries Reset guide.","/img/free-guide.jpg"];
+    if(key==="start-here") meta=["Start Here","New here? Start with the most-loved posts, the free 30-Day Boundaries Reset guide, and the story behind LivingWellMeg.",null];
+    if(key==="free-guide") meta=["Free 30-Day Boundaries Reset","Say it once. Mean it. Protect your peace. Get the free printable 30-Day Boundaries Reset, with one small step a day.","/img/free-guide-30-day.jpg"];
     if(key==="privacy") meta=["Privacy Policy","How LivingWellMeg handles your information on the website, in the shop and in the Boundary App.",null];
     if(key==="about") meta=["About","Real life, unfiltered growth and mindset. My journey to becoming whole, and inspiring you to do the same.",null];
     if(key==="journal") meta=[PRODUCTS[0].name,PRODUCTS[0].blurb,"/journal-cover.jpg"];
